@@ -241,36 +241,63 @@ field name, and the text after the colon is the value you change.
 
 ### Three kinds of values {.unnumbered}
 
-**Values** in data forms come in three forms:
+**Values** in data files come in three forms:
 
 - **A single line of text**, between quotation marks:
 
-```yaml
-title: "Introduction to R"
-```
+  ```yaml
+  title: "Introduction to R"
+  ```
 
-- **Several paragraphs**, after `|`. Start each line with the same number
-of spaces, and separate paragraphs with an empty line:
+  An empty text value is written as `""`, for
+  example `doi: ""`. To add the value, type your text between the
+  quotation marks: `doi: "10.5281/zenodo.1234567"`.
 
-```yaml
-description: |
-  This training introduces R, a free and widely used programming
-  language for data analysis.
+- **Several paragraphs**, after `|`. Start each line with the same
+  number of spaces, and separate paragraphs with an empty line:
 
-  Through short demonstrations and hands-on exercises, you learn how to
-  read, clean, summarise and plot your data.
-```
+  ```yaml
+  description: |
+    This training introduces R, a free and widely used programming
+    language for data analysis.
+
+    Through short demonstrations and hands-on exercises, you learn
+    how to read, clean, summarise and plot your data.
+  ```
 
 - **A list**: each line starting with `-` is one item. To add an item,
-copy a whole line, paste it below, and change the text. To remove an
-item, delete its whole line:
+  copy a whole line, paste it below, and change the text. To remove an
+  item, delete its whole line:
 
-```yaml
-keywords:
-  - "R"
-  - "Data analysis"
-  - "Data visualisation"
-```
+  ```yaml
+  keywords:
+    - "R"
+    - "Data analysis"
+    - "Data visualisation"
+  ```
+
+  An empty list value is written as `[]`, for example `funding: []`. To add the value, replace `[]` with the list items, each on its own line, starting
+  with `-` and indented under the field name.
+
+  ::: {.callout-note collapse="true" title="A list where each item has several fields"}
+  In some lists, each item has more than one field, for example
+  `funding`, where each funder has a name, a grant number and a grant
+  title. Then only the first field of each item starts with `-`, and the
+  other fields of the same item line up under it:
+
+  ```yaml
+  funding:
+    - funder: "European Commission"
+      grant_number: "101057388"
+      grant_title: "Name of the project"
+    - funder: "Swedish Research Council"
+      grant_number: "2023-01234"
+      grant_title: "Name of the other project"
+  ```
+
+  To add an item, copy all its lines, from the `-` to the last field,
+  and paste them below.
+  :::
 
 ### Keep the layout as it is {.unnumbered}
 
