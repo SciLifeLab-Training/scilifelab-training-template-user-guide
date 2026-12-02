@@ -72,7 +72,7 @@ In practice, FAIR training materials are:
 The template is designed to do most of the FAIRification for you, so
 that you can focus on the content of your training. It uses the
 training information you entered in your data files to generate
-`CITATION.cff`, `.zenodo.json`, parts of `README.md` and the Bioschemas
+`CITATION.cff`, `.zenodo.json`, parts of `README.md` and Bioschemas
 markup. The table shows, for each part of FAIR, what the template does
 and which information it uses. The collapsible box below the table
 tells you more about the generated files, and the role each one plays.
@@ -80,9 +80,9 @@ tells you more about the generated files, and the role each one plays.
 
 | FAIR | What the template does | Information comes from |
 |---|---|---|
-| **Findable** | Adds Bioschemas markup to your website, so search engines and training registries such as ELIXIR TeSS can find your training. | `data/course.yml`, such as the title, description and `keywords`. |
+| **Findable** | Adds Bioschemas markup and shared vocabulary (such as EDAM) to your website, so search engines and training registries such as ELIXIR TeSS can find your training. | `data/course.yml`, such as the title, description, `keywords` and `reuse.subjects`. |
 | **Accessible** | Publishes your website and repository openly on GitHub. | No extra information needed. |
-| **Interoperable** | Publishes your materials in open formats (Markdown and HTML). | Your materials, as `.qmd` files in `content/`. |
+| **Interoperable** | Publishes your materials in open formats (Markdown and HTML). | Your materials, as `.qmd` files in `content/`.|
 | **Reusable** | Shows the licence on every page, creates `CITATION.cff` and `.zenodo.json` with the authors and their ORCIDs, and includes instructor notes. | The licence in `data/course.yml`, the authors and ORCIDs in `data/team.yml`, and the instructor notes in `instructors/`. |
 
 : {tbl-colwidths="[16,46,38]"}
@@ -119,26 +119,34 @@ archived for the long term.
 
 This chapter goes through these steps one by one. 
 
-### Fill in the data files carefully {.unnumbered}
+### Fill in the data files carefully {#fill-in-the-data-files .unnumbered}
 
-The generated files take their information from your data files (see [FAIRification: the automated part](#fairification-the-automated-part)), so
-it's important to fill these in and keep them up to date. You probably
-filled in most of the FAIR information already, when you set up your
-training. To complete FAIRification, check these fields on **main**, and on the **branch
-of your training instance**:
+The generated files take their information from your data files (see
+[FAIRification: the automated part](#fairification-the-automated-part)),
+so it's important to fill these in and keep them up to date. You
+probably filled in most of this information already, when you set up
+your training.   
+  
+The one field you may not have seen yet is
+**`reuse.subjects`**: it's optional, but helps training registries list your
+training under the right subject. How to find and add subjects is explained in `data/course.yml` itself. 
+
+To complete FAIRification, check these fields on **main**, and on the
+**branch of your training instance**:
 
 | Information | Where | Good to know |
 |---|---|---|
-| **Licence** | `licence` and `licence_url` under `reuse` in `data/course.yml` | Says how others may reuse your materials. The template uses CC BY 4.0. If you choose another licence, also replace the text in `LICENSE.md` |
-| **Authors** | `data/team.yml` | Everyone in the team is an author in the citation and on Zenodo. To leave someone out, add `citation_author: false` to their entry: they are still shown on the website |
-| **ORCIDs** | `orcid` for each person in `data/team.yml` | An ORCID is a personal identifier for researchers, so their work is always credited to the right person. Write it like `"https://orcid.org/0000-0002-1825-0097"` |
 | **Keywords** | `keywords` in `data/course.yml` | Help people find your training on Zenodo and in training registries |
 | **Organisers and funding** | `organizers` and `funding` in `data/course.yml` | Credit the organisations behind the training, and the grants that paid for it |
+| **Licence** | `licence` and `licence_url` under `reuse` in `data/course.yml` | Says how others may reuse your materials. The template uses CC BY 4.0. If you choose another licence, also replace the text in `LICENSE.md` |
+| **Subjects** | `subjects` under `reuse` in `data/course.yml` | Agreed terms for the subject of your training, from EDAM or another shared vocabulary. Registries such as ELIXIR TeSS use them to list your training under the right subject. |
+| **Authors** | `data/team.yml` | Everyone in the team is an author in the citation and on Zenodo. To leave someone out, add `citation_author: false` to their entry: they are still shown on the website |
+| **ORCIDs** | `orcid` for each person in `data/team.yml` | An ORCID is a personal identifier for researchers, so their work is always credited to the right person. Write it like `"https://orcid.org/0000-0002-1825-0097"` |
 
 : {tbl-colwidths="[20,35,45]"}
 
 
-### Publish on Zenodo {.unnumbered}
+### Publish on Zenodo {#publish-on-zenodo .unnumbered}
 
 [Zenodo](https://zenodo.org) is a free, open repository for research
 outputs, such as papers, datasets, software and training materials. It

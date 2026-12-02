@@ -308,8 +308,7 @@ the explanations in the files give the details.
 
 ### The training: course.yml {.unnumbered}
 
-Open `data/course.yml` and work through the fields below, from top to
-bottom. You only change the **values**: the text after the colon. See
+Open `data/course.yml` and work through the fields listed in the table below. You only change the **values**: the text after the colon. See
 [Data files](repository-structure.qmd#data-files) for how a data file
 is built and the different types of data values.
 
@@ -342,9 +341,12 @@ line the mistake is in, see [Regular workflow - Work with the preview on](workfl
 
 The other fields under `reuse` can stay empty for now:
 
-- `doi`, `release_date` and `zenodo_communities` belong to publishing your training on Zenodo, and are explained in
-  [FAIRification](fairification.qmd).
-- `licence_id`, `website_url` and `preferred_citation` can stay empty for most trainings. The template works out the address 
+- `subjects`: for adding terms for the subject of your
+  training, from EDAM or another shared vocabulary, for training
+  registries such as ELIXIR TeSS. How to add them is explained in [FAIRification - Fill in the data files carefully](fairification.qmd#fill-in-the-data-files).
+- `doi`, `release_date` and `zenodo_communities`: belong to publishing your training on Zenodo, and are explained in
+  [FAIRification -  Publish on Zenodo](fairification.qmd#publish-on-zenodo).
+- `licence_id`, `website_url` and `preferred_citation`: can stay empty for most trainings. The template works out the address 
    of your website, and creates the citation from your team, title and DOI.
 
 For example, this is `data/course.yml` filled in for a made-up training,
