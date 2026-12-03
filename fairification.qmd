@@ -128,7 +128,7 @@ probably filled in most of this information already, when you set up
 your training.   
   
 The one field you may not have seen yet is
-**`reuse.subjects`**: it's optional, but helps training registries list your
+**`reuse.subjects`**: it helps training registries list your
 training under the right subject. How to find and add subjects is explained in `data/course.yml` itself. 
 
 To complete FAIRification, check these fields on **main**, and on the

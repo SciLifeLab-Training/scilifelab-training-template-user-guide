@@ -12,31 +12,30 @@ The figure below shows the steps you will follow:
 The [cheat sheet](#cheat-sheet) at the end of this chapter lists them
 all in one table.
 
-## Open your training
+## Open your training, sync changes, check the branch 
 
 Each time you start working, open your repository in VS Code and make
 sure you have the latest version.
 
-1. Open VS Code. It usually reopens the repository you worked on last.
+### Open your repository in VS Code {.unnumbered}
+
+Open VS Code. It usually reopens the repository you worked on last.
 
    ![](images/workflow-01-openrecent.png){width=80% fig-alt="Screenshot: Opening the repository from recent."}  
 
-   If not, choose **File → Open Recent**, or **File → Open Folder...**
-   and select your repository folder.   
+If not, choose **File → Open Recent**, or **File → Open Folder...** and select your repository folder.   
 
    ![](images/workflow-02-openrepository.png){width=80% fig-alt="Screenshot: Opening the repository from file."}
 
-2. **Get the latest version.** If you work together with others, they
-   may have uploaded changes since you last worked. In the bottom-left
-   corner of VS Code, click the circular arrows next to the branch name
-   (**Synchronize Changes**). This downloads their changes to your
-   computer.   
+### Get the latest version by synchronizing changes {.unnumbered}
+
+If you work together with others, they may have uploaded changes since you last worked. In the bottom-left corner of VS Code, click the circular arrows next to the branch name (**Synchronize Changes**). This downloads their changes to your computer.   
 
    ![](images/workflow-03-synchronizechanges.png){width=40% fig-alt="Screenshot: VS Code status bar with the branch name and the Synchronize Changes arrows."}
 
-   Before you start editing, **always** sync changes so you are working on the lastest version of your repository. 
+Before you start editing, **always sync changes** so you are working on the lastest version of your repository. 
 
-### Which part of your website are you working on? {#switch-branch .unnumbered}
+### Check which branch you are working on {#switch-branch .unnumbered}
 
 Apart from having the latest version, you also need to make sure you're
 working on the right part of your website. Your website has two kinds of
@@ -51,12 +50,11 @@ The bottom-left corner of VS Code shows the branch you're working on. Clicking t
 
    ![](images/workflow-04-branches.png){width=60% fig-alt="Screenshot: VS Code status bar showing the branch name main."}
 
-Before you start editing, **always** check that you're on the branch you
-want to change. To move to another branch, see
-[Switch branch](training-instances.qmd#switch-branch). 
-
 For your first change below, stay on the **main** branch.
 
+Before you start editing, **always** check that you're on the branch you
+want to change. How to move to another branch will be explained in 
+[Switch branch](training-instances.qmd#switch-branch). 
 
 ## Preview your website
 

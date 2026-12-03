@@ -242,9 +242,7 @@ Like for the landing page, the other fields under `reuse` can stay as they are f
 ::: {.callout-note collapse="true"}
 ## About the other reuse fields
 
-- `subjects`: for adding terms for the subject of your
-  training, from EDAM or another shared vocabulary, for training
-  registries such as ELIXIR TeSS. How to add them is explained in [FAIRification - Fill in the data files carefully](fairification.qmd#fill-in-the-data-files).
+- `subjects`: add training subject terms from EDAM or another shared vocabulary, read by training registries such as ELIXIR TeSS. How to add them is explained in [FAIRification - Fill in the data files carefully](fairification.qmd#fill-in-the-data-files).
 - `doi`, `version_doi`, `release_date` and `zenodo_communities`: belong to publishing your training on Zenodo, and are explained in
   [FAIRification -  Publish on Zenodo](fairification.qmd#publish-on-zenodo).
 - `licence_id`, `version`, `website_url` and `preferred_citation` can

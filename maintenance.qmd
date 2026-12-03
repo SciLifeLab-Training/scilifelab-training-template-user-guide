@@ -1,0 +1,339 @@
+---
+title: "Maintain your training"
+---
+
+Once your training website is online, with all your training
+information and materials, it needs a little looking after. More people
+may start working on the training with you, typos may slip in, links to
+other websites may stop working over time, and new, updated versions of the
+template may be released. This chapter shows how to keep your repository
+collaborative, up to date and free of errors.
+
+You will learn:
+
+- [How to work with collaborators](#how-to-work-with-collaborators)
+- [How to update to a new version of the template](#template-updates).
+- [What the weekly checks do](#weekly-checks), and what to do when they
+  find something.
+
+<br>
+
+## How to work with collaborators
+
+Many trainings are developed and taught by a team. This section shows
+how to give others access to your repository, how to protect the
+landing page from accidental changes, and how to work with pull requests.
+
+### Add collaborators {.unnumbered}
+
+If other people will help develop or maintain the training, you can give them
+access to the repository.
+
+1. In your repository, click **Settings**.
+
+   ![](images/maintenance-01-settings.png){fig-alt="The top of a GitHub repository page, with the Settings tab."}
+
+2. Under **Access** in the menu on the left, click
+   **Collaborators and teams**.
+
+   ![](images/maintenance-02-teams.png){width=60% fig-alt="The settings of a GitHub repository, with Collaborators and teams under Access in the menu on the left."}
+
+3. Click **Add people** or **Add teams**.
+4. Search for the person or team, choose a role, and click **Add**.
+
+   ![](images/maintenance-03-addpeople.png){width=70% fig-alt="The Collaborators and teams page on GitHub, with the buttons Add people and Add teams."}
+
+The options you see depend on whether the repository belongs to you or
+to an organisation, and on your permissions in that organisation.
+
+### Protect the landing page {#protect-main .unnumbered}
+
+When several people work in the same repository, it becomes more likely
+that changes end up on the wrong branch. For example, a collaborator who
+wants to add materials to a training instance may forget to switch to
+its branch, and commit their changes to **main**, the default branch,
+instead. That would change your landing page.
+
+To prevent this, you can protect your **main** branch. Changes to it then need your  approval first, so the landing page can't be changed by accident. 
+
+::: {.callout-note collapse="true" title="Why not make a training instance the default branch?"}
+You may see the advice to make the branch of your training instance the
+default branch, so that pull requests go there instead of to **main**.
+That works, but the [weekly checks](#weekly-checks) then stop running,
+because GitHub only runs them from the default branch. Protecting
+**main** prevents the same mistakes, and keeps the checks running.
+:::
+
+To protect the landing page:
+
+1. In your repository, go to **Settings → Rulesets → Rulesets**
+
+   ![](images/maintenance-04-rulesets.png){width=30% fig-alt="The settings menu of a GitHub repository, with Rulesets under Rules."}
+
+2. Click **New ruleset → New branch ruleset**
+
+   ![](images/maintenance-05-branchruleset.png){width=70% fig-alt="The Rulesets page on GitHub, with the New ruleset menu open and New branch ruleset in it."}
+
+3. Give it a name, for example "Protect the landing page", and set
+   **Enforcement status** to **Active**.
+4. Under **Target branches**, click **Add target → Include default
+   branch**.
+5. Tick **Require a pull request before merging**, and set **Required
+   approvals** to 1. Leave the other settings as they are.
+
+   ![](images/maintenance-06-rulesetsettings.png){width=70% fig-alt="The branch rules of a new ruleset on GitHub, with Require a pull request before merging ticked and Required approvals set to 1."}
+
+6. To make sure you will be able to change **main** directly, as described in this guide, add yourself to the bypass list. Under **Bypass list**, click **Add bypass**, and choose **Repository admin**.
+
+   ![](images/maintenance-07-rulesetbypass.png){width=70% fig-alt="The Bypass list of a new ruleset on GitHub, with Repository admin added."}
+
+7. At the bottom of the page, click **Create**.
+
+You have now protected your landing page. Collaborators who aren't on
+the bypass list can no longer push changes to **main** directly: their
+changes need an approval first.
+
+::: {.callout-note collapse="true" title="What does this look like for collaborators who aren't on the bypass list?"}
+When collaborators who aren't on the bypass list now open **main** in
+VS Code, a lock in front of **main** at the bottom left shows that it's
+protected.
+
+![](images/maintenance-08-lock.png){width=30% fig-alt="The bottom left of VS Code, with a lock in front of the branch name main."}
+
+When they commit a change on **main**, VS Code asks how they'd like to
+proceed.
+
+   ![](images/maintenance-09-protectedcommit.png){width=50% fig-alt="A message in VS Code: You are trying to commit to a protected branch. How would you like to proceed? With the buttons Commit to a New Branch, Commit Anyway and Cancel."}
+
+What they do next depends on whether they meant to change **main**:
+
+- **By accident**, for example materials meant for a training
+  instance: they click **Cancel**,
+  [switch](training-instances.qmd#switch-branch) to the branch of the
+  training instance, and commit there. Changes that haven't been
+  committed yet come along when they switch.
+- **On purpose**, for example to update the landing page: they bring
+  their change to **main** with a pull request.
+
+To bring a change to **main** with a pull request, they:
+
+1. In the message that pops up, click **Commit to a New Branch**.
+
+2. Give the branch a short name that says what they changed, for
+   example `update-course-title`, and press Enter. VS Code commits the
+   change to the new branch, and switches to it.
+
+   ![](images/maintenance-10-branchname.png){width=50% fig-alt="A box at the top of VS Code asking for the name of the new branch, with update-course-title typed in."}
+
+3. Click **Publish Branch** to push the new branch to GitHub.
+
+Next, they ask for their change to be brought into **main** by someone on the bypass list. Do to this, they create a **pull request**. On GitHub, they:
+
+1. Click **Compare & pull request** in the yellow bar at the top of the repository.
+
+   ![](images/maintenance-11-comparebar.png){width=70% fig-alt="A yellow bar on a GitHub repository page, saying that a branch had recent pushes, with the button Compare & pull request."}
+
+2. Check that the base is **main**, describe the change, and click
+   **Create pull request**.
+
+   ![](images/maintenance-12-createpr.png){width=70% fig-alt="The Open a pull request page on GitHub, with main as the base, a title and description, and the button Create pull request."}
+
+You, or another collaborator on the bypass list, then reviews the pull request: see
+[Approve change to main made by others](#review-pull-request), and merge it into **main**.
+:::
+
+### Approve changes made by others {#review-pull-request .unnumbered}
+
+When a collaborator who isn't on the bypass list wants to change
+**main**, they open a pull request (see the information dropdown *'What does this look like for collaborators who aren’t on the bypass list?'* above). 
+
+When a pull request is made for your repository, you get an email from GitHub, and the **Pull requests** tab in your repository shows a number.
+
+   ![](images/maintenance-13-prnumber.png){width=50% fig-alt=""}
+
+Nothing changes on **main** until you (or a collaborator on the bypass list) approves and merges the pull request.
+
+To review a pull request:
+
+1. In your repository, click **Pull requests**. A list of all open pull requests will open. 
+
+   ![](images/maintenance-14-pullrequests.png){width=70% fig-alt="The Pull requests tab of a GitHub repository, with one open pull request."}
+
+2. Open the pull request by clicking its title. 
+
+3. Under the 'Conversation' tab, read the description. 
+4. Switch to the **Files changed** tab to see what has
+   changed. Removed lines are red, and added lines are green.
+
+   ![](images/maintenance-15-fileschanged.png){width=70% fig-alt="The Files changed tab of a pull request on GitHub, with a removed line in red and an added line in green."}
+
+3. In the same tab, click **Submit review**, and choose what to do:
+   - **Approve**: the change is fine.
+   - **Request changes**: something needs to change first. Write what,
+     so the collaborator can fix it on the same branch and push it.
+     The pull request is updated by itself, and you can review it
+     again.
+
+   Then click **Submit review** at the bottom of the menu.
+
+   ![](images/maintenance-16-approve.png){width=50% fig-alt="The Review changes menu of a pull request on GitHub, with Approve selected and the button Submit review."}
+
+4. If you have approved the changes, and the proposed changes should go to **main**, go back to the **Conversation** tab and click **Merge pull request**. 
+
+   ![](images/maintenance-17-mergepr.png){width=50% fig-alt=""}
+
+   ::: {.callout-note collapse="true" title="A pull request you don't want to merge?"}
+   If the change shouldn't go to **main**, for example because it's meant
+   for a training instance, don't merge it. At the bottom of the pull
+   request, write a comment saying why, and click **Close pull request**.
+   The changes stay on the collaborator's branch, so nothing is lost.
+   :::
+
+
+5. Click **Confirm merge**. The change is now on **main**, and
+   GitHub updates your landing page.
+
+   ![](images/maintenance-18-confirmmerge.png){width=50% fig-alt=""}
+
+5. Click **Delete branch**. The branch is no longer needed, because
+   its change is now on **main**.
+
+   ![](images/maintenance-19-deletebranch.png){width=70% fig-alt=""}
+
+
+## Weekly checks {#weekly-checks}
+
+Every Monday morning, GitHub checks your training website for you. You
+don't have to do anything for this: the checks run by themselves, from
+the **main** branch.
+
+| Check | What it looks at |
+|---|---|
+| **Links** | Every link on your published website, on the landing page and in all training instances, including links to other websites |
+| **Spelling** | The files you write yourself, on **main** and on every training instance branch: the data files, the pages, your materials and the instructor notes |
+| **Template updates** | Whether there is a newer version of the template than the one your training is based on |
+
+: {tbl-colwidths="[25,75]"}
+
+When a check finds something, it opens an **issue** in your repository,
+and GitHub sends you an email about it. The checks never stop your
+website from being built or published: they only report.
+
+### Broken links and typos {#broken-links-and-typos .unnumbered}
+
+The link and spelling checks report in one issue, **Weekly check:
+broken links and possible typos**. Each week, the check updates that
+same issue, and closes it by itself once everything is fixed. You don't
+have to fix everything at once.
+
+1. Open the issue: in your repository on GitHub, click **Issues**.
+
+   ![](images/maintain-01-weeklycheck.png){fig-alt="An issue called Weekly check: broken links and possible typos, with a list of broken links per page, and a list of possible typos with the branch, file, line number, word and suggestion."}
+
+2. For each broken link, open the page it's on, and fix or remove the
+   link in the file that page comes from.
+3. For each possible typo, the issue shows the branch, the file and
+   line number, the word, and a suggestion. Fix it in that file, on that
+   branch.
+4. [Commit and push](workflow.qmd#commit-and-push-your-changes) your
+   changes. The next check, on Monday, updates the issue.
+
+::: {.callout-note collapse="true" title="A link works, or a word is spelled correctly, but it's still reported?"}
+- **A link that works,** but can't be checked automatically, for
+  example a page that needs a login: add its address to the file
+  `.lycheeignore` on **main**, on a line of its own. The link check
+  then skips it.
+- **A word that is spelled correctly,** for example a name: add it to
+  the file `.codespell-ignore` on **main**, in lower case, on a line of
+  its own. The spelling check then accepts it.
+
+Links to other websites can also be reported now and then because that
+website was briefly down. If the link works when you try it, wait for
+the next week's check: it's usually gone.
+:::
+
+::: {.callout-tip collapse="true" title="Don't want to wait until Monday?"}
+You can run a check yourself: on GitHub, click **Actions**, choose
+**Check links and spelling** in the list on the left, and click
+**Run workflow**.
+:::
+
+## Update to a new version of the template {#template-updates}
+
+The template is improved from time to time, for example with fixes,
+clearer error messages and new features. Your repository is a copy of
+the template, so it doesn't change when the template does. You decide
+whether and when to update.
+
+### How you hear about a new version {.unnumbered}
+
+When a new version of the template comes out, the weekly check opens an
+issue in your repository called **Template update available: version
+…**, with a link to the release notes. The release notes say what has
+changed, and how to update your repository.
+
+You can also get an email straight from the template repository, as
+soon as a new version is published:
+
+1. Open the
+   [SciLifeLab Training Webpage Template](https://github.com/SciLifeLab-Training/scilifelab-training-template)
+   on GitHub.
+2. At the top right, click **Watch**, and then **Custom**.
+
+   ![](images/setup-20-watchreleases.png){width=80% fig-alt="The Watch menu of the template repository on GitHub"}
+
+3. Tick **Releases**, and click **Apply**.
+
+   ![](images/setup-21-watchreleasesettings.png){width=55% fig-alt="The Watch menu of the template repository on GitHub, with Custom selected and Releases ticked."}
+
+### Should you update? {.unnumbered}
+
+Updating is optional: your website keeps working without it. Read the
+release notes, and decide:
+
+- **A fix for a problem you have,** for example an error message on
+  Windows: update.
+- **A new feature you'd like to use:** update when it suits you.
+- **Only changes you don't need:** you can skip this version. The next
+  update includes all earlier changes.
+
+If you decide not to update, close the issue. You won't be asked about
+the same version again.
+
+### Update your repository {.unnumbered}
+
+An update only replaces the template's own files, such as the scripts,
+the workflows and the styles. Your own files stay as they are: your
+data files, materials, instructor notes and images.
+
+1. Open the release notes of the new version. They list exactly which
+   files have changed, and whether you need to do anything else, for
+   example add a new field to a data file.
+2. Download the new version: at the bottom of the release notes, under
+   **Assets**, click **Source code (zip)**, and unzip it.
+3. [Switch](training-instances.qmd#switch-branch) to **main**, and copy
+   the changed files from the download into your repository, in the
+   same folders. Copy only the files the release notes list.
+4. Check the [preview](workflow.qmd#start-the-preview), then commit and
+   push.
+5. Do the same on the branch of your current training instance.
+6. Close the issue.
+
+Earlier training instances that have already taken place usually don't
+need the update: their websites keep working as they are.
+
+::: {.callout-important}
+Never copy the template's `data/`, `content/`, `instructors/` or `img/`
+folders over your own: they would replace your training's information
+and materials with the template's examples.
+:::
+
+::: {.callout-note collapse="true" title="You changed the template's own files yourself?"}
+If you changed one of the template's own files, for example
+`styles.css` to change the colours of your website, copying the new
+version replaces your changes. Before you copy it, compare the two
+versions, and copy your changes into the new file. Ask for help in the
+[template repository](https://github.com/SciLifeLab-Training/scilifelab-training-template/issues)
+if you're unsure.
+:::
+

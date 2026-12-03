@@ -76,50 +76,6 @@ page: it should be the name you just chose, not the template's name.
 
 ![](images/setup-03-opennewrepository.png){width=70% fig-alt="GitHub page showing a newly created repository based on the template."}
 
-**Receive updates to the template (recommended)**
-
-The template is improved from time to time, for example with fixes and
-new features. Your repository is a copy, so it doesn't change when the
-template does. To get an email when a new version of the template comes
-out:
-
-1. Re-open the [SciLifeLab Training Webpage Template](https://github.com/SciLifeLab-Training/scilifelab-training-template)
-   on GitHub.
-2. At the top right, click **Watch**, and then **Custom**.
-
-   ![](images/setup-20-watchreleases.png){width=80% fig-alt="The Watch menu of the template repository on GitHub"}
-
-3. Tick **Releases**, and click **Apply**.
-
-   ![](images/setup-21-watchreleasesettings.png){width=55% fig-alt="The Watch menu of the template repository on GitHub, with Custom selected and Releases ticked."}
-
-You then get an email for each new release of the template. The release
-says what has changed, and how to bring the changes into your own
-training repository.
-
-::: {.callout-tip collapse="true"}
-## Working with others? Add collaborators (optional)
-
-If other people will help develop or maintain the training, give them
-access to the repository. You can also come back to this later.
-
-1. In your newly created training repository, click **Settings**.
-
-   ![](images/setup-04-settings.png){fig-alt="The top of a GitHub repository page, with the Settings tab."}
-
-2. Under **Access** in the menu on the left, click
-   **Collaborators and teams**.
-
-   ![](images/setup-05-teams.png){fig-alt="The settings of a GitHub repository, with Collaborators and teams under Access in the menu on the left."}
-
-3. Click **Add people** or **Add teams**.
-4. Search for the person or team, choose a role, and click **Add**.
-
-   ![](images/setup-06-addpeople.png){fig-alt="The Collaborators and teams page on GitHub, with the buttons Add people and Add teams."}
-
-The options you see depend on whether the repository belongs to you or
-to an organisation, and on your permissions in that organisation.
-:::
 
 ## Publish your website
 

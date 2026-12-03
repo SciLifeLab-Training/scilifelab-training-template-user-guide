@@ -23,7 +23,9 @@ book:
     - training-instances.qmd
     - instance-pages-data-files.qmd
     - instance-pages-content.qmd
+    - maintenance.qmd
     - fairification.qmd
+
 
 format:
   html:
