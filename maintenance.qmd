@@ -11,7 +11,7 @@ collaborative, up to date and free of errors.
 
 You will learn:
 
-- [How to work with collaborators](#how-to-work-with-collaborators)
+- [How to work with collaborators](#how-to-work-with-collaborators): give others access, protect the landing page, handle pull requests 
 - [How to update to a new version of the template](#template-updates).
 - [What the weekly checks do](#weekly-checks), and what to do when they
   find something.
@@ -20,9 +20,24 @@ You will learn:
 
 ## How to work with collaborators
 
-Many trainings are developed and taught by a team. This section shows
-how to give others access to your repository, how to protect the
-landing page from accidental changes, and how to work with pull requests.
+Many trainings are developed and taught by a team. Co-teachers may
+add their own materials, update the schedule or write instructor
+notes, and new people may join when the training runs again. To work
+on the training, they need access to your repository, so they can make
+changes and push them to GitHub, just like you.
+
+Working together in one repository is convenient, but it also means
+that more people can change things, including things you'd rather
+keep stable, such as the landing page. GitHub has a few tools for
+this: you decide who has access, you can protect **main** from
+accidental changes, and collaborators can propose changes to it in a
+pull request, which you check before they go online.
+
+This section shows how to:
+
+- give others access to your repository;
+- protect the landing page from accidental changes;
+- review and approve changes that others propose.
 
 ### Add collaborators {.unnumbered}
 
@@ -139,19 +154,30 @@ Next, they ask for their change to be brought into **main** by someone on the by
    ![](images/maintenance-12-createpr.png){width=70% fig-alt="The Open a pull request page on GitHub, with main as the base, a title and description, and the button Create pull request."}
 
 You, or another collaborator on the bypass list, then reviews the pull request: see
-[Approve change to main made by others](#review-pull-request), and merge it into **main**.
+[Approve changes made by others](#review-pull-request), and merge it into **main**.
 :::
 
 ### Approve changes made by others {#review-pull-request .unnumbered}
 
-When a collaborator who isn't on the bypass list wants to change
-**main**, they open a pull request (see the information dropdown *'What does this look like for collaborators who aren’t on the bypass list?'* above). 
+Now that **main** is protected, collaborators who aren't on the bypass
+list can't change it directly. Instead, they put their changes on a
+branch of their own, and ask for those changes to be brought into
+**main**. That request is called a **pull request**: they ask you to
+"pull" their changes into **main**. (To see what this looks like for
+them, open the dropdown *What does this look like for collaborators
+who aren't on the bypass list?* above.)
 
-When a pull request is made for your repository, you get an email from GitHub, and the **Pull requests** tab in your repository shows a number.
+A pull request shows exactly what they've changed, so you can check it
+before it reaches your landing page. You then approve it and bring the
+changes into **main**, which is called **merging**, or ask them to
+change something first. Until a pull request is approved and merged,
+nothing changes on **main**, and your landing page stays as it is.
+
+When someone opens a pull request in your repository, GitHub sends you
+an email, and the **Pull requests** tab in your repository shows a
+number.
 
    ![](images/maintenance-13-prnumber.png){width=50% fig-alt=""}
-
-Nothing changes on **main** until you (or a collaborator on the bypass list) approves and merges the pull request.
 
 To review a pull request:
 
@@ -168,17 +194,17 @@ To review a pull request:
    ![](images/maintenance-15-fileschanged.png){width=70% fig-alt="The Files changed tab of a pull request on GitHub, with a removed line in red and an added line in green."}
 
 3. In the same tab, click **Submit review**, and choose what to do:
-   - **Approve**: the change is fine.
+   - **Approve**: the change is fine. Clicking approve will not yet publish the change. 
    - **Request changes**: something needs to change first. Write what,
-     so the collaborator can fix it on the same branch and push it.
-     The pull request is updated by itself, and you can review it
+     so the collaborator can fix it on the same branch and push it again.
+     The pull request is then updated by itself, and you can review it
      again.
 
    Then click **Submit review** at the bottom of the menu.
 
    ![](images/maintenance-16-approve.png){width=50% fig-alt="The Review changes menu of a pull request on GitHub, with Approve selected and the button Submit review."}
 
-4. If you have approved the changes, and the proposed changes should go to **main**, go back to the **Conversation** tab and click **Merge pull request**. 
+4. If you have approved the changes, and the proposed changes should be published on **main**, go back to the **Conversation** tab and click **Merge pull request**. 
 
    ![](images/maintenance-17-mergepr.png){width=50% fig-alt=""}
 
@@ -199,6 +225,97 @@ To review a pull request:
    its change is now on **main**.
 
    ![](images/maintenance-19-deletebranch.png){width=70% fig-alt=""}
+
+
+## How to update to a new version of the template {#template-updates}
+
+So far, this chapter has been about changes that you and your
+collaborators make to your training repository - as a copy of the template -, to suit your own training.
+
+The template itself changes too: it's improved from time to time, with
+bug fixes and new features.
+
+Your repository is an independent copy of the template, so it doesn't
+update automatically when the template does. This means that nothing
+changes without you knowing, and also that you decide yourself whether
+and when to bring a new version of the template into your repository.
+To help with this, the template and GitHub can tell you when a new
+version of the template has come out, and each new version comes with notes on how to
+update your repository accordingly. This section shows how.
+
+### How you hear about a new version {.unnumbered}
+
+There are two ways to hear about a new version of the template: an
+email from GitHub, which you turn on yourself, and a weekly check that
+is already built into your repository.
+
+**An email from the template repository**
+
+1. Open the [SciLifeLab Training Webpage Template](https://github.com/SciLifeLab-Training/scilifelab-training-template) on GitHub.
+2. At the top right, click **Watch**, and then **Custom**.
+
+   ![](images/setup-20-watchreleases.png){width=80% fig-alt="The Watch menu of the template repository on GitHub"}
+
+3. Tick **Releases**, and click **Apply**.
+
+   ![](images/setup-21-watchreleasesettings.png){width=55% fig-alt="The Watch menu of the template repository on GitHub, with Custom selected and Releases ticked."}
+
+From now on, GitHub sends you an email, to the address linked to your
+GitHub account, as soon as a new version of the template is released.
+
+**Automated weekly check in your repository**
+
+Your repository checks for new versions of the template by itself,
+every Monday. When there is a new version, the check opens an issue in
+your repository, under the **Issues** tab, called **Template update
+available: version …**. 
+
+### Update your repository {.unnumbered}
+Once you've heard about a new version of the template, updating is
+optional: your repository, and so your training website, keeps working
+without it. If the new template version fixes a problem you have, or adds a
+feature you'd like to use, it's a good idea to update.
+
+What you need to do to incorporate changes to the template to your own repository, depends on what has changed. Each new version of the template comes with **release notes**. These describe the update step by step: which files have changed, where to download them, and anything else you need to do, for example add a new field to a data file. You open the release notes from the email or the issue you received.
+
+In general, updating your repository works like this:
+
+1. Follow the steps in the release notes on **main**, which holds your
+   landing page.
+2. Follow them on the branch of your current training instance, and of
+   any upcoming instances.
+3. On each branch, check the [preview](workflow.qmd#start-the-preview),
+   then commit and push.
+4. Close the issue.
+
+Training instances that have already taken place usually don't need
+the update: their websites keep working as they are.
+
+::: {.callout-important title="Keep your own training's files when updating"}
+When you update, never copy the template's `data/`, `content/`,
+`instructors/` or `img/` folders over your own. They would replace your
+training's information and materials with the template's examples.
+:::
+
+::: {.callout-important title="Keep your changes to the template's 🔒 files when updating"}
+If you changed one of the files marked 🔒 in
+[Repository structure](repository-structure.qmd), for example
+`styles.css` to change the colours of your website, copying the new
+version of that file replaces your changes. Before you copy it, compare
+the two versions, and add your changes to the new file. Ask for help in
+the
+[template repository](https://github.com/SciLifeLab-Training/scilifelab-training-template/issues)
+if you're unsure.
+:::
+
+### If you decide not to update {.unnumbered}
+
+If you don't want to update, simply close the issue. You won't be asked
+about the same version again.
+
+If you update later, follow the release notes of every version you
+skipped, starting with the oldest. Each version's release notes only
+list the files changed in that version.
 
 
 ## Weekly checks {#weekly-checks}
@@ -256,84 +373,5 @@ the next week's check: it's usually gone.
 You can run a check yourself: on GitHub, click **Actions**, choose
 **Check links and spelling** in the list on the left, and click
 **Run workflow**.
-:::
-
-## Update to a new version of the template {#template-updates}
-
-The template is improved from time to time, for example with fixes,
-clearer error messages and new features. Your repository is a copy of
-the template, so it doesn't change when the template does. You decide
-whether and when to update.
-
-### How you hear about a new version {.unnumbered}
-
-When a new version of the template comes out, the weekly check opens an
-issue in your repository called **Template update available: version
-…**, with a link to the release notes. The release notes say what has
-changed, and how to update your repository.
-
-You can also get an email straight from the template repository, as
-soon as a new version is published:
-
-1. Open the
-   [SciLifeLab Training Webpage Template](https://github.com/SciLifeLab-Training/scilifelab-training-template)
-   on GitHub.
-2. At the top right, click **Watch**, and then **Custom**.
-
-   ![](images/setup-20-watchreleases.png){width=80% fig-alt="The Watch menu of the template repository on GitHub"}
-
-3. Tick **Releases**, and click **Apply**.
-
-   ![](images/setup-21-watchreleasesettings.png){width=55% fig-alt="The Watch menu of the template repository on GitHub, with Custom selected and Releases ticked."}
-
-### Should you update? {.unnumbered}
-
-Updating is optional: your website keeps working without it. Read the
-release notes, and decide:
-
-- **A fix for a problem you have,** for example an error message on
-  Windows: update.
-- **A new feature you'd like to use:** update when it suits you.
-- **Only changes you don't need:** you can skip this version. The next
-  update includes all earlier changes.
-
-If you decide not to update, close the issue. You won't be asked about
-the same version again.
-
-### Update your repository {.unnumbered}
-
-An update only replaces the template's own files, such as the scripts,
-the workflows and the styles. Your own files stay as they are: your
-data files, materials, instructor notes and images.
-
-1. Open the release notes of the new version. They list exactly which
-   files have changed, and whether you need to do anything else, for
-   example add a new field to a data file.
-2. Download the new version: at the bottom of the release notes, under
-   **Assets**, click **Source code (zip)**, and unzip it.
-3. [Switch](training-instances.qmd#switch-branch) to **main**, and copy
-   the changed files from the download into your repository, in the
-   same folders. Copy only the files the release notes list.
-4. Check the [preview](workflow.qmd#start-the-preview), then commit and
-   push.
-5. Do the same on the branch of your current training instance.
-6. Close the issue.
-
-Earlier training instances that have already taken place usually don't
-need the update: their websites keep working as they are.
-
-::: {.callout-important}
-Never copy the template's `data/`, `content/`, `instructors/` or `img/`
-folders over your own: they would replace your training's information
-and materials with the template's examples.
-:::
-
-::: {.callout-note collapse="true" title="You changed the template's own files yourself?"}
-If you changed one of the template's own files, for example
-`styles.css` to change the colours of your website, copying the new
-version replaces your changes. Before you copy it, compare the two
-versions, and copy your changes into the new file. Ask for help in the
-[template repository](https://github.com/SciLifeLab-Training/scilifelab-training-template/issues)
-if you're unsure.
 :::
 
