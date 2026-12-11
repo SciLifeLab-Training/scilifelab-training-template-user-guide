@@ -221,11 +221,11 @@ ul.task-list li input[type="checkbox"] {
 
 
 <p>Once your training website is online, with all your training information and materials, it needs a little looking after. More people may start working on the training with you, typos may slip in, links to other websites may stop working over time, and new, updated versions of the template may be released. This chapter shows how to keep your repository collaborative, up to date and free of errors.</p>
-<p>You will learn:</p>
+<p>You will learn how to:</p>
 <ul>
-<li><a href="#how-to-work-with-collaborators">How to work with collaborators</a>: give others access, protect the landing page, and handle pull requests.</li>
-<li><a href="#template-updates">How to update to a new version of the template</a>: be notified when a new version of the template is released, and update your repository accordingly.</li>
-<li><a href="#weekly-checks">How the automated link and spelling checks work</a>: and what to do when they find something.</li>
+<li><a href="#how-to-work-with-collaborators">Work with collaborators</a>: give others access to your repository, protect the landing page, and review changes that others propose.</li>
+<li><a href="#template-updates">Update to a new version of the template</a>: hear when a new version comes out, and update your repository.</li>
+<li><a href="#weekly-checks">Use the automated link and spelling checks</a>: see what they found, and fix it.</li>
 </ul>
 <p><br></p>
 <section id="how-to-work-with-collaborators" class="level2" data-number="9.1">
@@ -332,7 +332,7 @@ ul.task-list li input[type="checkbox"] {
 <p>Now that <strong>main</strong> is protected, collaborators who aren’t on the bypass list can’t change it directly. Instead, they put their changes on a branch of their own, and ask for those changes to be brought into <strong>main</strong>. That request is called a <strong>pull request</strong>: they ask you to “pull” their changes into <strong>main</strong>. (To see what this looks like for them, open the dropdown <em>What does this look like for collaborators who aren’t on the bypass list?</em> above.)</p>
 <p>A pull request shows exactly what they’ve changed, so you can check it before it reaches your landing page. You then approve it and bring the changes into <strong>main</strong>, which is called <strong>merging</strong>, or ask them to change something first. Until a pull request is approved and merged, nothing changes on <strong>main</strong>, and your landing page stays as it is.</p>
 <p>When someone opens a pull request in your repository, GitHub sends you an email, and the <strong>Pull requests</strong> tab in your repository shows a number.</p>
-<p><a href="images/maintenance-13-prnumber.png" class="lightbox" data-gallery="quarto-lightbox-gallery-13"><img src="images/maintenance-13-prnumber.png" class="img-fluid" style="width:50.0%" alt=""></a></p>
+<p><a href="images/maintenance-13-prnumber.png" class="lightbox" data-gallery="quarto-lightbox-gallery-13"><img src="images/maintenance-13-prnumber.png" class="img-fluid" style="width:50.0%" alt="The tabs at the top of a GitHub repository, with the number 1 next to Pull requests."></a></p>
 <p>To review a pull request:</p>
 <ol type="1">
 <li><p>In your repository, click <strong>Pull requests</strong>. A list of all open pull requests will open.</p>
@@ -349,7 +349,7 @@ ul.task-list li input[type="checkbox"] {
 <p>Then click <strong>Submit review</strong> at the bottom of the menu.</p>
 <p><a href="images/maintenance-16-approve.png" class="lightbox" data-gallery="quarto-lightbox-gallery-16"><img src="images/maintenance-16-approve.png" class="img-fluid" style="width:50.0%" alt="The Review changes menu of a pull request on GitHub, with Approve selected and the button Submit review."></a></p></li>
 <li><p>If you have approved the changes, and the proposed changes should be published on <strong>main</strong>, go back to the <strong>Conversation</strong> tab and click <strong>Merge pull request</strong>.</p>
-<p><a href="images/maintenance-17-mergepr.png" class="lightbox" data-gallery="quarto-lightbox-gallery-17"><img src="images/maintenance-17-mergepr.png" class="img-fluid" style="width:50.0%" alt=""></a></p>
+<p><a href="images/maintenance-17-mergepr.png" class="lightbox" data-gallery="quarto-lightbox-gallery-17"><img src="images/maintenance-17-mergepr.png" class="img-fluid" style="width:50.0%" alt="The bottom of an approved pull request on GitHub, with the green button Merge pull request."></a></p>
 <div class="callout callout-style-default callout-note callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-3-contents" aria-controls="callout-3" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
@@ -367,9 +367,9 @@ ul.task-list li input[type="checkbox"] {
 </div>
 </div></li>
 <li><p>Click <strong>Confirm merge</strong>. The change is now on <strong>main</strong>, and GitHub updates your landing page.</p>
-<p><a href="images/maintenance-18-confirmmerge.png" class="lightbox" data-gallery="quarto-lightbox-gallery-18"><img src="images/maintenance-18-confirmmerge.png" class="img-fluid" style="width:50.0%" alt=""></a></p></li>
+<p><a href="images/maintenance-18-confirmmerge.png" class="lightbox" data-gallery="quarto-lightbox-gallery-18"><img src="images/maintenance-18-confirmmerge.png" class="img-fluid" style="width:50.0%" alt="The bottom of a pull request on GitHub, with the button Confirm merge."></a></p></li>
 <li><p>Click <strong>Delete branch</strong>. The branch is no longer needed, because its change is now on <strong>main</strong>.</p>
-<p><a href="images/maintenance-19-deletebranch.png" class="lightbox" data-gallery="quarto-lightbox-gallery-19"><img src="images/maintenance-19-deletebranch.png" class="img-fluid" style="width:70.0%" alt=""></a></p></li>
+<p><a href="images/maintenance-19-deletebranch.png" class="lightbox" data-gallery="quarto-lightbox-gallery-19"><img src="images/maintenance-19-deletebranch.png" class="img-fluid" style="width:70.0%" alt="A merged pull request on GitHub, with the message that it was merged and the button Delete branch."></a></p></li>
 </ol>
 </section>
 </section>
@@ -534,9 +534,9 @@ Note
 <div class="callout-body-container callout-body">
 <ul>
 <li><p><strong>A link that works,</strong> but can’t be checked automatically, for example a page that needs a login: add its address to the file <code>.lycheeignore</code> on <strong>main</strong>, on a line of its own, for example <code>https://canvas.su.se/courses/12345</code>. The link check then skips it, and every longer address that starts with it.</p>
-<p><a href="images/maintenance-29-lycheeignore.png" class="lightbox" data-gallery="quarto-lightbox-gallery-31"><img src="images/maintenance-29-lycheeignore.png" class="img-fluid" style="width:70.0%" alt=""></a></p></li>
+<p><a href="images/maintenance-29-lycheeignore.png" class="lightbox" data-gallery="quarto-lightbox-gallery-31"><img src="images/maintenance-29-lycheeignore.png" class="img-fluid" style="width:70.0%" alt="The file .lycheeignore open in VS Code, with a web address added on a line of its own at the end."></a></p></li>
 <li><p><strong>A word that is spelled correctly,</strong> for example a name or a word in another language, such as the Swedish “som”: add it to the file <code>.codespell-ignore</code> on <strong>main</strong>, in lower case, on a line of its own. The spelling check then accepts it.</p>
-<p><a href="images/maintenance-30-codespellignore.png" class="lightbox" data-gallery="quarto-lightbox-gallery-32"><img src="images/maintenance-30-codespellignore.png" class="img-fluid" style="width:70.0%" alt=""></a></p></li>
+<p><a href="images/maintenance-30-codespellignore.png" class="lightbox" data-gallery="quarto-lightbox-gallery-32"><img src="images/maintenance-30-codespellignore.png" class="img-fluid" style="width:70.0%" alt="The file .codespell-ignore open in VS Code, with a word added in lower case on a line of its own."></a></p></li>
 </ul>
 <p>Links to other websites can also be reported now and then because that website was briefly down. If the link works when you try it, wait for the next week’s check: it’s usually gone.</p>
 </div>

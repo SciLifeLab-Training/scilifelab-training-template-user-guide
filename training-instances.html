@@ -241,7 +241,7 @@ ul.task-list li input[type="checkbox"] {
 <div class="bys-row">
 <p><span class="bys-label">How</span></p>
 <div>
-<p>Start the preview, make your changes, and commit and push them, as described in <a href="./workflow.html">Regular workflow</a>.</p>
+<p>Start the <a href="./workflow.html#start-the-preview">preview</a>, make your changes, and <a href="./workflow.html#commit-and-push-your-changes">commit and push</a> them, as described in <a href="./workflow.html">Regular workflow</a>. You can commit several changes together.</p>
 </div>
 </div>
 <div class="bys-row">
@@ -341,7 +341,7 @@ Important
 </div>
 <section id="choose-a-name" class="level3 unnumbered">
 <h3 class="unnumbered" data-anchor-id="choose-a-name">Choose a name</h3>
-<p>Each training instance branch is named <strong>release-</strong> followed by the year and month in which the training instance is given, written as YYMM (see <a href="./repository-structure.html#branches">Branches</a>). For example:</p>
+<p>Each training instance branch must be named <strong>release-</strong> followed by the year and month in which the training instance is given, written as YYMM (see <a href="./repository-structure.html#branches">Branches</a>). For example:</p>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 40%">
@@ -422,7 +422,26 @@ Important
 <li><p>Type the name of the new branch, for example <code>release-2706</code>, and press <strong>Enter</strong>.</p>
 <p><a href="images/instance-07-branchname.png" class="lightbox" data-gallery="quarto-lightbox-gallery-7"><img src="images/instance-07-branchname.png" class="img-fluid" style="width:80.0%" alt="Screenshot: new branch name typed."></a></p></li>
 <li><p>Open the <strong>Source Control</strong> panel and click <strong>Publish Branch</strong>. This puts the new branch on GitHub.</p>
-<p><a href="images/instance-08-publishbranch.png" class="lightbox" data-gallery="quarto-lightbox-gallery-8"><img src="images/instance-08-publishbranch.png" class="img-fluid" style="width:45.0%" alt="Screenshot: source control panel with publish branch button."></a></p></li>
+<p><a href="images/instance-08-publishbranch.png" class="lightbox" data-gallery="quarto-lightbox-gallery-8"><img src="images/instance-08-publishbranch.png" class="img-fluid" style="width:45.0%" alt="Screenshot: source control panel with publish branch button."></a></p>
+<p>After you publish a new training instance branch, or push changes to a training instance branch, GitHub shows a yellow bar at the top of your repository page for a while, saying that the branch “had recent pushes”, with a <strong>Compare &amp; pull request</strong> button.</p>
+<p><a href="images/instance-16-comparebar.png" class="lightbox" data-gallery="quarto-lightbox-gallery-9"><img src="images/instance-16-comparebar.png" class="img-fluid" style="width:75.0%" alt="A yellow bar on a GitHub repository page: release-2706 had recent pushes, with the button Compare &amp; pull request."></a></p>
+<p><strong>You can ignore it.</strong> Each training instance stays on its own branch, with its own website, so you never need to bring its changes anywhere else. The bar disappears by itself.</p>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-5-contents" aria-controls="callout-5" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>When do you need a pull request?
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-5" class="callout-5-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Only in one situation: when you work with others, <strong>main</strong> is <a href="./maintenance.html#protect-main">protected</a>, and someone who isn’t on the bypass list wants to change <strong>main</strong>. VS Code then tells them so when they commit. This is explained in <a href="./maintenance.html#review-pull-request">Maintain your training</a>.</p>
+</div>
+</div>
+</div></li>
 </ol>
 </section>
 </section>
@@ -437,17 +456,19 @@ Important
 <ol type="1">
 <li><p>Make sure you’ve committed any changes you made on your new training instance branch, and switch to the <strong>main</strong> branch, as described in <a href="#switch-branch">Switch branch</a>.</p></li>
 <li><p>Open <code>data/instances.yml</code>. It lists the training instances the landing page links to: one entry per training instance, from <code>- slug:</code> to <code>sort_key:</code>. The comments at the top of the file explain each field.</p>
-<p><a href="images/instance-09-instancesoverview.png" class="lightbox" data-gallery="quarto-lightbox-gallery-9"><img src="images/instance-09-instancesoverview.png" class="img-fluid" style="width:80.0%" alt="Screenshot: all instances listed in instances.yml on the main branch."></a></p></li>
-<li><p>The list contains example training instances. Change the first one, with <code>slug: "0000"</code>, into your own training instance: change its <code>slug</code>, <code>label</code>, <code>instance_url</code> and <code>sort_key</code>. If registration is open, add the link to the registration page or form under <code>registration_url</code>. Without registration, keep <code>registration_url: ""</code> and the registration button will disappear.</p>
+<p><a href="images/instance-09-instancesoverview.png" class="lightbox" data-gallery="quarto-lightbox-gallery-10"><img src="images/instance-09-instancesoverview.png" class="img-fluid" style="width:80.0%" alt="Screenshot: all instances listed in instances.yml on the main branch."></a></p></li>
+<li><p>The list contains example training instances. Change the first one, with <code>slug: "0000"</code>, into your own training instance: change its <code>slug</code>, <code>label</code>, <code>instance_url</code> and <code>sort_key</code>.</p></li>
+<li><p>If registration is open, add the link to the registration page or form under <code>registration_url</code>. Without registration, keep <code>registration_url: ""</code> and the registration button will disappear.</p>
 <p>For example, for a June 2027 training instance with no registration:</p>
-<p><a href="images/instance-10-june27instance.png" class="lightbox" data-gallery="quarto-lightbox-gallery-10"><img src="images/instance-10-june27instance.png" class="img-fluid" style="width:25.0%" alt="Screenshot: one instance filled out for a training instance in june 2027."></a></p></li>
+<p><a href="images/instance-10-june27instance.png" class="lightbox" data-gallery="quarto-lightbox-gallery-11"><img src="images/instance-10-june27instance.png" class="img-fluid" style="width:25.0%" alt="Screenshot: one instance filled out for a training instance in june 2027."></a></p></li>
 <li><p>Delete the other examples, <strong>2505</strong> and <strong>2411</strong>: each whole entry, from <code>- slug:</code> to <code>sort_key:</code>. They are only there to show how the list works in the template, and link to websites that don’t exist in your repository.</p></li>
 <li><p>Save the file, and check the preview: the hero button and the <strong>All training instances</strong> banner now show your training instance.</p>
-<p><a href="images/instance-11-instanceonlandingpage.png" class="lightbox" data-gallery="quarto-lightbox-gallery-11"><img src="images/instance-11-instanceonlandingpage.png" class="img-fluid" style="width:75.0%" alt="Screenshot: landing page showing the june 2027 training instance."></a></p>
-<p>Commit and push your changes.</p></li>
+<p><a href="images/instance-11-instanceonlandingpage.png" class="lightbox" data-gallery="quarto-lightbox-gallery-12"><img src="images/instance-11-instanceonlandingpage.png" class="img-fluid" style="width:75.0%" alt="Screenshot: landing page showing the June 2027 training instance."></a></p>
+<p>In the preview, these buttons don’t lead to your training instance yet: clicking them shows a “not found” page. That’s normal. The preview only shows the landing page, from <strong>main</strong>, while the website of your training instance is built from its own branch. Once you push your changes to GitHub, they will be visible on the published website, and the buttons will lead to your training instance.</p></li>
+<li><p>Commit and push your changes.</p></li>
 </ol>
 <div class="callout callout-style-default callout-tip callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-5-contents" aria-controls="callout-5" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-6-contents" aria-controls="callout-6" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -456,16 +477,16 @@ Important
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-5" class="callout-5-contents callout-collapse collapse">
+<div id="callout-6" class="callout-6-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>Once your own training instance exists, you no longer need the example <strong>release-0000</strong> branch. You can keep it, to look up how something was set up in the template, or delete it:</p>
 <ol type="1">
 <li><p>Delete the branch: on your repository’s main page on GitHub, click <strong>Branches</strong>.</p>
-<p><a href="images/instance-12-githubbranches.png" class="lightbox" data-gallery="quarto-lightbox-gallery-12"><img src="images/instance-12-githubbranches.png" class="img-fluid" style="width:40.0%" alt="Screenshot: branches link on github in web browser."></a></p>
+<p><a href="images/instance-12-githubbranches.png" class="lightbox" data-gallery="quarto-lightbox-gallery-13"><img src="images/instance-12-githubbranches.png" class="img-fluid" style="width:40.0%" alt="Screenshot: branches link on github in web browser."></a></p>
 <p>Click the bin icon next to <strong>release-0000</strong>.</p>
-<p><a href="images/instance-13-deletebranch.png" class="lightbox" data-gallery="quarto-lightbox-gallery-13"><img src="images/instance-13-deletebranch.png" class="img-fluid" style="width:75.0%" alt="Screenshot: delete branches on github in web browser."></a></p></li>
+<p><a href="images/instance-13-deletebranch.png" class="lightbox" data-gallery="quarto-lightbox-gallery-14"><img src="images/instance-13-deletebranch.png" class="img-fluid" style="width:75.0%" alt="Screenshot: delete branches on github in web browser."></a></p></li>
 <li><p>Delete its website: on the <strong>gh-pages</strong> branch on GitHub, open the <code>0000</code> folder, click <strong>⋯</strong> at the top right, and choose <strong>Delete directory</strong>.</p>
-<p><a href="images/instance-14-deletedirectory.png" class="lightbox" data-gallery="quarto-lightbox-gallery-14"><img src="images/instance-14-deletedirectory.png" class="img-fluid" style="width:85.0%" alt="Screenshot: delete directory on gh-pages branch on github in web browser."></a></p></li>
+<p><a href="images/instance-14-deletedirectory.png" class="lightbox" data-gallery="quarto-lightbox-gallery-15"><img src="images/instance-14-deletedirectory.png" class="img-fluid" style="width:85.0%" alt="Screenshot: delete directory on gh-pages branch on github in web browser."></a></p></li>
 </ol>
 <p><strong>Only delete it when your own first training instance is ready.</strong> Your later training instances start from your own previous one, so you don’t need <strong>release-0000</strong> for those. But once deleted, it’s gone!</p>
 </div>
@@ -495,7 +516,7 @@ Important
 <li><p>Switch to the <strong>main</strong> branch, and open <code>data/instances.yml</code>.</p></li>
 <li><p>Add the new training instance: copy the entry of the current one, paste it at the top of the list, and change <code>slug</code>, <code>label</code>, <code>instance_url</code> and <code>sort_key</code>. Add a registration URL if registration is open.</p></li>
 <li><p>Make the new training instance the current one. In the entry of the previous training instance, change <code>status: current</code> to <code>status: previous</code>, and <code>show_in_hero: true</code> to <code>show_in_hero: false</code>.</p>
-<p><a href="images/instance-15-nexttraininginstance.png" class="lightbox" data-gallery="quarto-lightbox-gallery-15"><img src="images/instance-15-nexttraininginstance.png" class="img-fluid" style="width:45.0%" alt="Screenshot: data/instances.yml on main branch with a new november 2027 training instance added."></a></p>
+<p><a href="images/instance-15-nexttraininginstance.png" class="lightbox" data-gallery="quarto-lightbox-gallery-16"><img src="images/instance-15-nexttraininginstance.png" class="img-fluid" style="width:45.0%" alt="Screenshot: data/instances.yml on main branch with a new november 2027 training instance added."></a></p>
 <div class="callout callout-style-default callout-note callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
