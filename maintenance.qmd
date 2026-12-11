@@ -180,7 +180,7 @@ When someone opens a pull request in your repository, GitHub sends you
 an email, and the **Pull requests** tab in your repository shows a
 number.
 
-   ![](images/maintenance-13-prnumber.png){width=50% fig-alt=""}
+![](images/maintenance-13-prnumber.png){width=50% fig-alt="The tabs at the top of a GitHub repository, with the number 1 next to Pull requests."}
 
 To review a pull request:
 
@@ -209,7 +209,7 @@ To review a pull request:
 
 4. If you have approved the changes, and the proposed changes should be published on **main**, go back to the **Conversation** tab and click **Merge pull request**. 
 
-   ![](images/maintenance-17-mergepr.png){width=50% fig-alt=""}
+   ![](images/maintenance-17-mergepr.png){width=50% fig-alt="The bottom of an approved pull request on GitHub, with the green button Merge pull request."}
 
    ::: {.callout-note collapse="true" title="A pull request you don't want to merge?"}
    If the change shouldn't go to **main**, for example because it's meant
@@ -222,12 +222,12 @@ To review a pull request:
 5. Click **Confirm merge**. The change is now on **main**, and
    GitHub updates your landing page.
 
-   ![](images/maintenance-18-confirmmerge.png){width=50% fig-alt=""}
+   ![](images/maintenance-18-confirmmerge.png){width=50% fig-alt="The bottom of a pull request on GitHub, with the button Confirm merge."}
 
 5. Click **Delete branch**. The branch is no longer needed, because
    its change is now on **main**.
 
-   ![](images/maintenance-19-deletebranch.png){width=70% fig-alt=""}
+   ![](images/maintenance-19-deletebranch.png){width=70% fig-alt="A merged pull request on GitHub, with the message that it was merged and the button Delete branch."}
 
 
 ## How to update to a new version of the template {#template-updates}
@@ -441,16 +441,14 @@ the open issue, or opens a new one if the last one was already closed.
   `https://canvas.su.se/courses/12345`. The link check then skips it,
   and every longer address that starts with it.
 
-   ![](images/maintenance-29-lycheeignore.png){width=70% fig-alt=""}
-
+   ![](images/maintenance-29-lycheeignore.png){width=70% fig-alt="The file .lycheeignore open in VS Code, with a web address added on a line of its own at the end."}
 
 - **A word that is spelled correctly,** for example a name or a word in
   another language, such as the Swedish "som": add it to the file
   `.codespell-ignore` on **main**, in lower case, on a line of its own.
   The spelling check then accepts it.
 
-   ![](images/maintenance-30-codespellignore.png){width=70% fig-alt=""}
-
+   ![](images/maintenance-30-codespellignore.png){width=70% fig-alt="The file .codespell-ignore open in VS Code, with a word added in lower case on a line of its own."}
 
 Links to other websites can also be reported now and then because that
 website was briefly down. If the link works when you try it, wait for

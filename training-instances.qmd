@@ -195,9 +195,28 @@ the bottom-left corner shows its name.
    ![](images/instance-07-branchname.png){width=80% fig-alt="Screenshot: new branch name typed."} 
 
 4. Open the **Source Control** panel and click **Publish Branch**. This
-   puts the new branch on GitHub.  
+   puts the new branch on GitHub.
 
-   ![](images/instance-08-publishbranch.png){width=45% fig-alt="Screenshot: source control panel with publish branch button."} 
+   ![](images/instance-08-publishbranch.png){width=45% fig-alt="Screenshot: source control panel with publish branch button."}
+
+   After you publish a new branch or push changes to a training instance branch, GitHub shows a yellow
+   bar at the top of your repository page for a while, saying that the
+   branch "had recent pushes", with a **Compare & pull request**
+   button.
+
+   ![](images/instance-16-comparebar.png){width=75% fig-alt="A yellow bar on a GitHub repository page: release-2706 had recent pushes, with the button Compare & pull request."}
+
+   **You can ignore it.** Each training instance stays on its own
+   branch, with its own website, so you never need to bring its changes
+   anywhere else. The bar disappears by itself.
+
+   ::: {.callout-note collapse="true" title="When do you need a pull request?"}
+   Only in one situation: when you work with others, **main** is
+   [protected](maintenance.qmd#protect-main), and someone who isn't on
+   the bypass list wants to change **main**. VS Code then tells them
+   so when they commit. This is explained in
+   [Maintain your training](maintenance.qmd#review-pull-request).
+   :::
 
 ## Add an instance to the landing page
 
@@ -220,24 +239,31 @@ To add your first training instance to the landing page:
    
 3. The list contains example training instances. Change the first one,
    with `slug: "0000"`, into your own training instance: change its
-   `slug`, `label`, `instance_url` and `sort_key`. If registration is
-   open, add the link to the registration page or form under
+   `slug`, `label`, `instance_url` and `sort_key`. 
+   
+4. If registration is open, add the link to the registration page or form under
    `registration_url`. Without registration, keep `registration_url: ""` and the registration button will disappear. 
 
    For example, for a June 2027 training instance with no registration:
 
    ![](images/instance-10-june27instance.png){width=25% fig-alt="Screenshot: one instance filled out for a training instance in june 2027."}
-   
 
-4. Delete the other examples, **2505** and **2411**: each whole entry,
+5. Delete the other examples, **2505** and **2411**: each whole entry,
    from `- slug:` to `sort_key:`. They are only there to show how the
    list works in the template, and link to websites that don't exist in your repository.
-5. Save the file, and check the preview: the hero button and the
-   **All training instances** banner now show your training instance.
+6. Save the file, and check the preview: the hero button
+   and the **All training instances** banner now show your training
+   instance.
 
-   ![](images/instance-11-instanceonlandingpage.png){width=75% fig-alt="Screenshot: landing page showing the june 2027 training instance."}
+   ![](images/instance-11-instanceonlandingpage.png){width=75% fig-alt="Screenshot: landing page showing the June 2027 training instance."}
 
-   Commit and push your changes.
+   In the preview, these buttons don't lead to your training instance
+   yet: clicking them shows a "not found" page. That's normal. The
+   preview only shows the landing page, from **main**, while the
+   website of your training instance is built from its own branch. On
+   the published website, the buttons work.
+
+7. Commit and push your changes.
 
 ::: {.callout-tip collapse="true"}
 ## Optional: delete the release-0000 branch
