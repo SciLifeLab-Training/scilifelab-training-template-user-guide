@@ -33,8 +33,9 @@ On two branches: the new branch of your training instance, for example
 [How]{.bys-label}
 
 ::: {}
-Start the preview, make your changes, and commit and push them, as
-described in [Regular workflow](workflow.qmd).
+Start the [preview](workflow.qmd#start-the-preview), make your
+changes, and [commit and push](workflow.qmd#commit-and-push-your-changes)
+them, as described in [Regular workflow](workflow.qmd).
 :::
 :::
 

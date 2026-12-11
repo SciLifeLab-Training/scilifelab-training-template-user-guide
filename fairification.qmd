@@ -38,8 +38,9 @@ and also takes place on GitHub and on [zenodo.org](https://zenodo.org).
 [How]{.bys-label}
 
 ::: {}
-Start the preview, make your changes, and commit and push them, as
-described in [Regular workflow](workflow.qmd). You can commit several
+Start the [preview](workflow.qmd#start-the-preview), make your
+changes, and [commit and push](workflow.qmd#commit-and-push-your-changes)
+them, as described in [Regular workflow](workflow.qmd). You can commit several
 changes together.
 :::
 :::
