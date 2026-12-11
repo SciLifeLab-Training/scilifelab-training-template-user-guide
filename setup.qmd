@@ -60,7 +60,7 @@ create your own repository as a copy of the template:
 3. Fill in the form:
    - Turn **Include all branches** **on**. This is required!
    - Under **Owner**, select the GitHub organisation or account where the
-     repository should live, for example SciLifeLab-Training, NBISweden,
+     repository should live, for example [SciLifeLab-Training](https://github.com/SciLifeLab-Training), [NBISweden](https://github.com/NBISweden),
      or your personal account.
    - Under **Repository name**, enter a short name in lowercase, with
      hyphens instead of spaces, for example `introduction-to-r`. The name
@@ -190,12 +190,12 @@ To clone your repository and open it in VS Code:
 
 5. When VS Code asks whether to open the repository, click **Open**.
 
+If VS Code suggests installing **recommended extensions**, click
+**Install**. They help VS Code understand the files used in the template.
+
 The files and folders of your repository now appear in the **Explorer**
 panel on the left side of VS Code. Throughout this guide, you open files
 by clicking them there.
-
-If VS Code suggests installing **recommended extensions**, click
-**Install**. They help VS Code understand the files used in the template.
 
 ![](images/setup-15-VScodeexplorerpanel.png){fig-alt="Screenshot: VS Code Explorer with the repository open."}
 

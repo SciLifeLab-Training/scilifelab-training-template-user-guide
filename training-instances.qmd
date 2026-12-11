@@ -35,7 +35,7 @@ On two branches: the new branch of your training instance, for example
 ::: {}
 Start the [preview](workflow.qmd#start-the-preview), make your
 changes, and [commit and push](workflow.qmd#commit-and-push-your-changes)
-them, as described in [Regular workflow](workflow.qmd).
+them, as described in [Regular workflow](workflow.qmd). You can commit several changes together.
 :::
 :::
 
@@ -128,7 +128,7 @@ need its own website, or do the cohorts share one?
 
 ### Choose a name {.unnumbered}
 
-Each training instance branch is named **release-** followed by the year
+Each training instance branch must be named **release-** followed by the year
 and month in which the training instance is given, written as YYMM (see
 [Branches](repository-structure.qmd#branches)). For example:
 
@@ -199,8 +199,7 @@ the bottom-left corner shows its name.
 
    ![](images/instance-08-publishbranch.png){width=45% fig-alt="Screenshot: source control panel with publish branch button."}
 
-   After you publish a new branch or push changes to a training instance branch, GitHub shows a yellow
-   bar at the top of your repository page for a while, saying that the
+   After you publish a new training instance branch, or push changes to a training instance branch, GitHub shows a yellow bar at the top of your repository page for a while, saying that the
    branch "had recent pushes", with a **Compare & pull request**
    button.
 
@@ -260,8 +259,7 @@ To add your first training instance to the landing page:
    In the preview, these buttons don't lead to your training instance
    yet: clicking them shows a "not found" page. That's normal. The
    preview only shows the landing page, from **main**, while the
-   website of your training instance is built from its own branch. On
-   the published website, the buttons work.
+   website of your training instance is built from its own branch. Once you push your changes to GitHub, they will be visible on the published website, and the buttons will lead to your training instance.  
 
 7. Commit and push your changes.
 
