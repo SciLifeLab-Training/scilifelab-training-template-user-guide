@@ -11,9 +11,9 @@ collaborative, up to date and free of errors.
 
 You will learn:
 
-- [How to work with collaborators](#how-to-work-with-collaborators): give others access, protect the landing page, handle pull requests 
-- [How to update to a new version of the template](#template-updates).
-- [What the weekly checks do](#weekly-checks), and what to do when they
+- [How to work with collaborators](#how-to-work-with-collaborators): give others access, protect the landing page, and handle pull requests. 
+- [How to update to a new version of the template](#template-updates): be notified when a new version of the template is released, and update your repository accordingly. 
+- [How the automated link and spelling checks work](#weekly-checks): and what to do when they
   find something.
 
 <br>
@@ -270,9 +270,14 @@ every Monday. When there is a new version, the check opens an issue in
 your repository, under the **Issues** tab, called **Template update
 available: version …**. 
 
+   ![](images/maintenance-20-issues.png){width=65% fig-alt="The issues menu of the training repository on GitHub."}
+
+Open the issue and follow the instructions below to update your repository. 
+
+
 ### Update your repository {.unnumbered}
 Once you've heard about a new version of the template, updating is
-optional: your repository, and so your training website, keeps working
+optional: your repository, and thus your training website, keeps working
 without it. If the new template version fixes a problem you have, or adds a
 feature you'd like to use, it's a good idea to update.
 
@@ -318,42 +323,113 @@ skipped, starting with the oldest. Each version's release notes only
 list the files changed in that version.
 
 
-## Weekly checks {#weekly-checks}
+## How the automated link and spelling checks work {#weekly-checks}
 
-Every Monday morning, GitHub checks your training website for you. You
-don't have to do anything for this: the checks run by themselves, from
-the **main** branch.
+A training website grows over time, and small problems slip in easily.
+A typo in a new page goes unnoticed, or a link that worked when you
+added it stops working because the other website moved or removed the
+page. These are some of the most common problems on training websites,
+and they're hard to spot yourself, especially on a website with many
+pages and training instances.
+
+That's why your repository automatically checks your training website for you, every
+Monday morning. It looks for broken links on your published website,
+and for possible typos in the files you write yourself. You don't have
+to do anything for this: the checks run by themselves, from the
+**main** branch, and only ask for your attention when they find
+something.
 
 | Check | What it looks at |
 |---|---|
 | **Links** | Every link on your published website, on the landing page and in all training instances, including links to other websites |
 | **Spelling** | The files you write yourself, on **main** and on every training instance branch: the data files, the pages, your materials and the instructor notes |
-| **Template updates** | Whether there is a newer version of the template than the one your training is based on |
 
 : {tbl-colwidths="[25,75]"}
 
-When a check finds something, it opens an **issue** in your repository,
-and GitHub sends you an email about it. The checks never stop your
-website from being built or published: they only report.
+::: {.callout-note}
+The checks never stop your website from being built or published, even
+when they find something: they only report it.
+:::
 
-### Broken links and typos {#broken-links-and-typos .unnumbered}
+### How do I know the check found something? {.unnumbered}
 
-The link and spelling checks report in one issue, **Weekly check:
-broken links and possible typos**. Each week, the check updates that
-same issue, and closes it by itself once everything is fixed. You don't
-have to fix everything at once.
+When a check finds something, it opens an **issue** in your
+repository, and GitHub usually sends you an email about it. In your
+repository on GitHub, a number then appears next to **Issues** at the
+top.
 
-1. Open the issue: in your repository on GitHub, click **Issues**.
+![](images/maintenance-21-issuefound.png){width=65% fig-alt="The tabs at the top of a GitHub repository, with the number 1 next to Issues."}
 
-   ![](images/maintain-01-weeklycheck.png){fig-alt="An issue called Weekly check: broken links and possible typos, with a list of broken links per page, and a list of possible typos with the branch, file, line number, word and suggestion."}
+To see what the check found, click **Issues**. A list of open issues
+appears. The link and spelling check's issue is called **Weekly check:
+broken links and possible typos**.
 
-2. For each broken link, open the page it's on, and fix or remove the
-   link in the file that page comes from.
-3. For each possible typo, the issue shows the branch, the file and
-   line number, the word, and a suggestion. Fix it in that file, on that
-   branch.
-4. [Commit and push](workflow.qmd#commit-and-push-your-changes) your
-   changes. The next check, on Monday, updates the issue.
+![](images/maintenance-22-issuesmenu.png){width=75% fig-alt="The list of open issues in a GitHub repository, with the issue Weekly check: broken links and possible typos."}
+
+Click the issue to open it. It lists what the check found, in two
+parts: **Broken links** and **Possible typos**.
+
+![](images/maintenance-23-weeklycheckoutput.png){width=70% fig-alt="An issue called Weekly check: broken links and possible typos. Under Broken links, a link on the page 0000/content/index.html that gives 404 Not Found. Under Possible typos, three lines, each with the branch, the file and line number, the misspelled word and a suggestion."}
+
+**Broken links** are listed per page of your published website. In
+this example, the page is `0000/content/index.html`:
+
+- `0000` is the training instance, so the branch **release-0000**.
+- `content/index.html` is the page, which comes from the file
+  `content/index.qmd` on that branch.
+
+The broken link itself is
+`https://github.com/SciLifeLab-Training/markdown-exercises-does-not-exist`,
+and **404 Not Found** means that the page it points to doesn't exist.
+(Links on the landing page are listed under pages without a number in
+front, such as `index.html`, and come from **main**.)
+
+**Possible typos** are listed one per line: the branch, the file and
+line number, the word, and a suggestion. In this example, there are
+three:
+
+- On **release-0000**, in `content/index.qmd`, line 7: "seperate"
+  should be "separate".
+- On **release-0000**, in `data/course.yml`, line 81: "langauge"
+  should be "language".
+- On **release-0000**, in `data/course.yml`, line 85: "excercises"
+  should be "exercises".
+
+### Fixing broken links and typos {#broken-links-and-typos .unnumbered}
+
+Fixing broken links and typos is optional, and you don't have to fix
+everything at once. Each week, the check updates the same issue with
+what's left, and closes it automatically once everything is fixed.
+
+To fix what the check found:
+
+1. [Switch](training-instances.qmd#switch-branch) to the branch named
+   in the issue.
+2. Fix each broken link or typo in the file where it appears:
+   - **Broken link:** search the file for the link's address, then
+     correct or remove it.
+
+      ![](images/maintenance-24-fixbrokenlink.png){width=70% fig-alt="Searching a file for a broken link's address in the editor."}
+
+   - **Typo:** go to the line number given in the issue, and correct
+     the word.
+
+      ![](images/maintenance-25-typecontent.png){width=70% fig-alt="The issue listing a typo with its file and line number."}
+
+      ![](images/maintenance-26-typodata.png){width=70% fig-alt="Correcting the misspelled word at that line in the file."}
+
+3. [Commit and push](workflow.qmd#commit-and-push-your-changes) your
+   changes.
+
+   ![](images/maintenance-27-pushcommit.png){width=30% fig-alt="The Source Control panel in VS Code, with a commit message typed in and the Commit button."}
+
+The next check, on Monday, updates the issue. If everything is fixed,
+it closes the issue by itself. The issues tab will then show no open issues. 
+
+![](images/maintenance-28-issueclosed.png){width=75% fig-alt="A closed issue on GitHub, with the comment: Everything is fixed: this week's check found no broken links or typos."}
+
+If the check finds new broken links or possible typos (or the old ones are not fixed), it updates
+the open issue, or opens a new one if the last one was already closed.
 
 ::: {.callout-note collapse="true" title="A link works, or a word is spelled correctly, but it's still reported?"}
 - **A link that works,** but can't be checked automatically, for
@@ -370,8 +446,9 @@ the next week's check: it's usually gone.
 :::
 
 ::: {.callout-tip collapse="true" title="Don't want to wait until Monday?"}
-You can run a check yourself: on GitHub, click **Actions**, choose
-**Check links and spelling** in the list on the left, and click
-**Run workflow**.
+You can run the check yourself. First wait until your website has been
+rebuilt: under **Actions**, the run for your push should have a green
+tick. Then click **Check links and spelling** in the list on the left,
+click **Run workflow**, leave the branch on **main**, and click the
+green **Run workflow** button.
 :::
-
