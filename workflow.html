@@ -207,8 +207,14 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
+  <a href="./maintenance.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Maintain your training</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
   <a href="./fairification.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">FAIRification</span></span></a>
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">FAIRification</span></span></a>
   </div>
 </li>
     </ul>
@@ -221,7 +227,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
     <h2 id="toc-title">On this page</h2>
    
   <ul class="collapse">
-  <li><a href="#open-your-training" id="toc-open-your-training" class="nav-link active" data-scroll-target="#open-your-training"><span class="header-section-number">3.1</span> Open your training</a></li>
+  <li><a href="#open-your-training-sync-changes-check-the-branch" id="toc-open-your-training-sync-changes-check-the-branch" class="nav-link active" data-scroll-target="#open-your-training-sync-changes-check-the-branch"><span class="header-section-number">3.1</span> Open your training, sync changes, check the branch</a></li>
   <li><a href="#preview-your-website" id="toc-preview-your-website" class="nav-link" data-scroll-target="#preview-your-website"><span class="header-section-number">3.2</span> Preview your website</a></li>
   <li><a href="#make-a-change" id="toc-make-a-change" class="nav-link" data-scroll-target="#make-a-change"><span class="header-section-number">3.3</span> Make a change</a></li>
   <li><a href="#commit-and-push-your-changes" id="toc-commit-and-push-your-changes" class="nav-link" data-scroll-target="#commit-and-push-your-changes"><span class="header-section-number">3.4</span> Commit and push your changes</a></li>
@@ -256,20 +262,24 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <p>The figure below shows the steps you will follow:</p>
 <p><a href="images/workflow-overview-image.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1"><img src="images/workflow-overview-image.png" class="img-fluid" alt="Workflow showing the regular editing and publishing steps."></a></p>
 <p>The <a href="#cheat-sheet">cheat sheet</a> at the end of this chapter lists them all in one table.</p>
-<section id="open-your-training" class="level2" data-number="3.1">
-<h2 data-number="3.1" data-anchor-id="open-your-training"><span class="header-section-number">3.1</span> Open your training</h2>
+<section id="open-your-training-sync-changes-check-the-branch" class="level2" data-number="3.1">
+<h2 data-number="3.1" data-anchor-id="open-your-training-sync-changes-check-the-branch"><span class="header-section-number">3.1</span> Open your training, sync changes, check the branch</h2>
 <p>Each time you start working, open your repository in VS Code and make sure you have the latest version.</p>
-<ol type="1">
-<li><p>Open VS Code. It usually reopens the repository you worked on last.</p>
+<section id="open-your-repository-in-vs-code" class="level3 unnumbered">
+<h3 class="unnumbered" data-anchor-id="open-your-repository-in-vs-code">Open your repository in VS Code</h3>
+<p>Open VS Code. It usually reopens the repository you worked on last.</p>
 <p><a href="images/workflow-01-openrecent.png" class="lightbox" data-gallery="quarto-lightbox-gallery-2"><img src="images/workflow-01-openrecent.png" class="img-fluid" style="width:80.0%" alt="Screenshot: Opening the repository from recent."></a></p>
 <p>If not, choose <strong>File → Open Recent</strong>, or <strong>File → Open Folder…</strong> and select your repository folder.</p>
-<p><a href="images/workflow-02-openrepository.png" class="lightbox" data-gallery="quarto-lightbox-gallery-3"><img src="images/workflow-02-openrepository.png" class="img-fluid" style="width:80.0%" alt="Screenshot: Opening the repository from file."></a></p></li>
-<li><p><strong>Get the latest version.</strong> If you work together with others, they may have uploaded changes since you last worked. In the bottom-left corner of VS Code, click the circular arrows next to the branch name (<strong>Synchronize Changes</strong>). This downloads their changes to your computer.</p>
+<p><a href="images/workflow-02-openrepository.png" class="lightbox" data-gallery="quarto-lightbox-gallery-3"><img src="images/workflow-02-openrepository.png" class="img-fluid" style="width:80.0%" alt="Screenshot: Opening the repository from file."></a></p>
+</section>
+<section id="get-the-latest-version-by-synchronizing-changes" class="level3 unnumbered">
+<h3 class="unnumbered" data-anchor-id="get-the-latest-version-by-synchronizing-changes">Get the latest version by synchronizing changes</h3>
+<p>If you work together with others, they may have uploaded changes since you last worked. In the bottom-left corner of VS Code, click the circular arrows next to the branch name (<strong>Synchronize Changes</strong>). This downloads their changes to your computer.</p>
 <p><a href="images/workflow-03-synchronizechanges.png" class="lightbox" data-gallery="quarto-lightbox-gallery-4"><img src="images/workflow-03-synchronizechanges.png" class="img-fluid" style="width:40.0%" alt="Screenshot: VS Code status bar with the branch name and the Synchronize Changes arrows."></a></p>
-<p>Before you start editing, <strong>always</strong> sync changes so you are working on the lastest version of your repository.</p></li>
-</ol>
+<p>Before you start editing, <strong>always sync changes</strong> so you are working on the lastest version of your repository.</p>
+</section>
 <section id="switch-branch" class="level3 unnumbered">
-<h3 class="unnumbered" data-anchor-id="switch-branch">Which part of your website are you working on?</h3>
+<h3 class="unnumbered" data-anchor-id="switch-branch">Check which branch you are working on</h3>
 <p>Apart from having the latest version, you also need to make sure you’re working on the right part of your website. Your website has two kinds of parts, and your repository keeps each one on its own <strong>branch</strong>:</p>
 <ul>
 <li><strong>main branch</strong>: the landing page of your training.</li>
@@ -278,8 +288,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <p>Branches are explained in more detail in <a href="./repository-structure.html#branches">Repository structure</a>.</p>
 <p>The bottom-left corner of VS Code shows the branch you’re working on. Clicking the current branch will open a list of all branches that your repository contains at the top.</p>
 <p><a href="images/workflow-04-branches.png" class="lightbox" data-gallery="quarto-lightbox-gallery-5"><img src="images/workflow-04-branches.png" class="img-fluid" style="width:60.0%" alt="Screenshot: VS Code status bar showing the branch name main."></a></p>
-<p>Before you start editing, <strong>always</strong> check that you’re on the branch you want to change. To move to another branch, see <a href="./training-instances.html#switch-branch">Switch branch</a>.</p>
 <p>For your first change below, stay on the <strong>main</strong> branch.</p>
+<p>Before you start editing, <strong>always</strong> check that you’re on the branch you want to change. How to move to another branch will be explained in <a href="./training-instances.html#switch-branch">Switch branch</a>.</p>
 </section>
 </section>
 <section id="preview-your-website" class="level2" data-number="3.2">

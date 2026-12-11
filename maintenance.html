@@ -1,0 +1,1117 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>9&nbsp; Maintain your training – Training Webpage Template – User Guide</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./fairification.html" rel="next">
+<link href="./instance-pages-content.html" rel="prev">
+<link href="./images/favicon.png" rel="icon" type="image/png">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-8141c31b12be1f67465bed69e2110aa9.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script src="site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
+<link href="site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
+<link href="site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="nav-sidebar floating quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav" aria-label="Toolbar">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./maintenance.html"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Maintain your training</span></a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Site">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header sidebar-header-stacked">
+      <a href="./index.html" class="sidebar-logo-link">
+      <img src="./images/logo-scilifelab-green.png" alt="" class="sidebar-logo light-content py-0 d-lg-inline d-none">
+      <img src="./images/logo-scilifelab-green.png" alt="" class="sidebar-logo dark-content py-0 d-lg-inline d-none">
+      </a>
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">Training Webpage Template – User Guide</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Introduction</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./setup.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Set up your training</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./workflow.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Regular workflow</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./repository-structure.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Repository structure</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./landing-page.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Landing page</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./training-instances.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Training instances</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./instance-pages-data-files.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Instance pages - Data files</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./instance-pages-content.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Instance pages - Content</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./maintenance.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Maintain your training</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./fairification.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">FAIRification</span></span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul class="collapse">
+  <li><a href="#how-to-work-with-collaborators" id="toc-how-to-work-with-collaborators" class="nav-link active" data-scroll-target="#how-to-work-with-collaborators"><span class="header-section-number">9.1</span> How to work with collaborators</a></li>
+  <li><a href="#template-updates" id="toc-template-updates" class="nav-link" data-scroll-target="#template-updates"><span class="header-section-number">9.2</span> How to update to a new version of the template</a></li>
+  <li><a href="#weekly-checks" id="toc-weekly-checks" class="nav-link" data-scroll-target="#weekly-checks"><span class="header-section-number">9.3</span> How the automated link and spelling checks work</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Maintain your training</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p>Once your training website is online, with all your training information and materials, it needs a little looking after. More people may start working on the training with you, typos may slip in, links to other websites may stop working over time, and new, updated versions of the template may be released. This chapter shows how to keep your repository collaborative, up to date and free of errors.</p>
+<p>You will learn:</p>
+<ul>
+<li><a href="#how-to-work-with-collaborators">How to work with collaborators</a>: give others access, protect the landing page, and handle pull requests.</li>
+<li><a href="#template-updates">How to update to a new version of the template</a>: be notified when a new version of the template is released, and update your repository accordingly.</li>
+<li><a href="#weekly-checks">How the automated link and spelling checks work</a>: and what to do when they find something.</li>
+</ul>
+<p><br></p>
+<section id="how-to-work-with-collaborators" class="level2" data-number="9.1">
+<h2 data-number="9.1" data-anchor-id="how-to-work-with-collaborators"><span class="header-section-number">9.1</span> How to work with collaborators</h2>
+<p>Many trainings are developed and taught by a team. Co-teachers may add their own materials, update the schedule or write instructor notes, and new people may join when the training runs again. To work on the training, they need access to your repository, so they can make changes and push them to GitHub, just like you.</p>
+<p>Working together in one repository is convenient, but it also means that more people can change things, including things you’d rather keep stable, such as the landing page. GitHub has a few tools for this: you decide who has access, you can protect <strong>main</strong> from accidental changes, and collaborators can propose changes to it in a pull request, which you check before they go online.</p>
+<p>This section shows how to:</p>
+<ul>
+<li>give others access to your repository;</li>
+<li>protect the landing page from accidental changes;</li>
+<li>review and approve changes that others propose.</li>
+</ul>
+<section id="add-collaborators" class="level3 unnumbered">
+<h3 class="unnumbered" data-anchor-id="add-collaborators">Add collaborators</h3>
+<p>If other people will help develop or maintain the training, you can give them access to the repository.</p>
+<ol type="1">
+<li><p>In your repository, click <strong>Settings</strong>.</p>
+<p><a href="images/maintenance-01-settings.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1"><img src="images/maintenance-01-settings.png" class="img-fluid" alt="The top of a GitHub repository page, with the Settings tab."></a></p></li>
+<li><p>Under <strong>Access</strong> in the menu on the left, click <strong>Collaborators and teams</strong>.</p>
+<p><a href="images/maintenance-02-teams.png" class="lightbox" data-gallery="quarto-lightbox-gallery-2"><img src="images/maintenance-02-teams.png" class="img-fluid" style="width:60.0%" alt="The settings of a GitHub repository, with Collaborators and teams under Access in the menu on the left."></a></p></li>
+<li><p>Click <strong>Add people</strong> or <strong>Add teams</strong>.</p></li>
+<li><p>Search for the person or team, choose a role, and click <strong>Add</strong>.</p>
+<p><a href="images/maintenance-03-addpeople.png" class="lightbox" data-gallery="quarto-lightbox-gallery-3"><img src="images/maintenance-03-addpeople.png" class="img-fluid" style="width:70.0%" alt="The Collaborators and teams page on GitHub, with the buttons Add people and Add teams."></a></p></li>
+</ol>
+<p>The options you see depend on whether the repository belongs to you or to an organisation, and on your permissions in that organisation.</p>
+</section>
+<section id="protect-main" class="level3 unnumbered">
+<h3 class="unnumbered" data-anchor-id="protect-main">Protect the landing page</h3>
+<p>When several people work in the same repository, it becomes more likely that changes end up on the wrong branch. For example, a collaborator who wants to add materials to a training instance may forget to switch to its branch, and commit their changes to <strong>main</strong>, the default branch, instead. That would change your landing page.</p>
+<p>To prevent this, you can protect your <strong>main</strong> branch. Changes to it then need your approval first, so the landing page can’t be changed by accident.</p>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-1-contents" aria-controls="callout-1" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Why not make a training instance the default branch?
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-1" class="callout-1-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>You may see the advice to make the branch of your training instance the default branch, so that pull requests go there instead of to <strong>main</strong>. That works, but the <a href="#weekly-checks">weekly checks</a> then stop running, because GitHub only runs them from the default branch. Protecting <strong>main</strong> prevents the same mistakes, and keeps the checks running.</p>
+</div>
+</div>
+</div>
+<p>To protect the landing page:</p>
+<ol type="1">
+<li><p>In your repository, go to <strong>Settings → Rulesets → Rulesets</strong></p>
+<p><a href="images/maintenance-04-rulesets.png" class="lightbox" data-gallery="quarto-lightbox-gallery-4"><img src="images/maintenance-04-rulesets.png" class="img-fluid" style="width:30.0%" alt="The settings menu of a GitHub repository, with Rulesets under Rules."></a></p></li>
+<li><p>Click <strong>New ruleset → New branch ruleset</strong></p>
+<p><a href="images/maintenance-05-branchruleset.png" class="lightbox" data-gallery="quarto-lightbox-gallery-5"><img src="images/maintenance-05-branchruleset.png" class="img-fluid" style="width:70.0%" alt="The Rulesets page on GitHub, with the New ruleset menu open and New branch ruleset in it."></a></p></li>
+<li><p>Give it a name, for example “Protect the landing page”, and set <strong>Enforcement status</strong> to <strong>Active</strong>.</p></li>
+<li><p>Under <strong>Target branches</strong>, click <strong>Add target → Include default branch</strong>.</p></li>
+<li><p>Tick <strong>Require a pull request before merging</strong>, and set <strong>Required approvals</strong> to 1. Leave the other settings as they are.</p>
+<p><a href="images/maintenance-06-rulesetsettings.png" class="lightbox" data-gallery="quarto-lightbox-gallery-6"><img src="images/maintenance-06-rulesetsettings.png" class="img-fluid" style="width:70.0%" alt="The branch rules of a new ruleset on GitHub, with Require a pull request before merging ticked and Required approvals set to 1."></a></p></li>
+<li><p>To make sure you will be able to change <strong>main</strong> directly, as described in this guide, add yourself to the bypass list. Under <strong>Bypass list</strong>, click <strong>Add bypass</strong>, and choose <strong>Repository admin</strong>.</p>
+<p><a href="images/maintenance-07-rulesetbypass.png" class="lightbox" data-gallery="quarto-lightbox-gallery-7"><img src="images/maintenance-07-rulesetbypass.png" class="img-fluid" style="width:70.0%" alt="The Bypass list of a new ruleset on GitHub, with Repository admin added."></a></p></li>
+<li><p>At the bottom of the page, click <strong>Create</strong>.</p></li>
+</ol>
+<p>You have now protected your landing page. Collaborators who aren’t on the bypass list can no longer push changes to <strong>main</strong> directly: their changes need an approval first.</p>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-2-contents" aria-controls="callout-2" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>What does this look like for collaborators who aren’t on the bypass list?
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-2" class="callout-2-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>When collaborators who aren’t on the bypass list now open <strong>main</strong> in VS Code, a lock in front of <strong>main</strong> at the bottom left shows that it’s protected.</p>
+<p><a href="images/maintenance-08-lock.png" class="lightbox" data-gallery="quarto-lightbox-gallery-8"><img src="images/maintenance-08-lock.png" class="img-fluid" style="width:30.0%" alt="The bottom left of VS Code, with a lock in front of the branch name main."></a></p>
+<p>When they commit a change on <strong>main</strong>, VS Code asks how they’d like to proceed.</p>
+<p><a href="images/maintenance-09-protectedcommit.png" class="lightbox" data-gallery="quarto-lightbox-gallery-9"><img src="images/maintenance-09-protectedcommit.png" class="img-fluid" style="width:50.0%" alt="A message in VS Code: You are trying to commit to a protected branch. How would you like to proceed? With the buttons Commit to a New Branch, Commit Anyway and Cancel."></a></p>
+<p>What they do next depends on whether they meant to change <strong>main</strong>:</p>
+<ul>
+<li><strong>By accident</strong>, for example materials meant for a training instance: they click <strong>Cancel</strong>, <a href="./training-instances.html#switch-branch">switch</a> to the branch of the training instance, and commit there. Changes that haven’t been committed yet come along when they switch.</li>
+<li><strong>On purpose</strong>, for example to update the landing page: they bring their change to <strong>main</strong> with a pull request.</li>
+</ul>
+<p>To bring a change to <strong>main</strong> with a pull request, they:</p>
+<ol type="1">
+<li><p>In the message that pops up, click <strong>Commit to a New Branch</strong>.</p></li>
+<li><p>Give the branch a short name that says what they changed, for example <code>update-course-title</code>, and press Enter. VS Code commits the change to the new branch, and switches to it.</p>
+<p><a href="images/maintenance-10-branchname.png" class="lightbox" data-gallery="quarto-lightbox-gallery-10"><img src="images/maintenance-10-branchname.png" class="img-fluid" style="width:50.0%" alt="A box at the top of VS Code asking for the name of the new branch, with update-course-title typed in."></a></p></li>
+<li><p>Click <strong>Publish Branch</strong> to push the new branch to GitHub.</p></li>
+</ol>
+<p>Next, they ask for their change to be brought into <strong>main</strong> by someone on the bypass list. Do to this, they create a <strong>pull request</strong>. On GitHub, they:</p>
+<ol type="1">
+<li><p>Click <strong>Compare &amp; pull request</strong> in the yellow bar at the top of the repository.</p>
+<p><a href="images/maintenance-11-comparebar.png" class="lightbox" data-gallery="quarto-lightbox-gallery-11"><img src="images/maintenance-11-comparebar.png" class="img-fluid" style="width:70.0%" alt="A yellow bar on a GitHub repository page, saying that a branch had recent pushes, with the button Compare &amp; pull request."></a></p></li>
+<li><p>Check that the base is <strong>main</strong>, describe the change, and click <strong>Create pull request</strong>.</p>
+<p><a href="images/maintenance-12-createpr.png" class="lightbox" data-gallery="quarto-lightbox-gallery-12"><img src="images/maintenance-12-createpr.png" class="img-fluid" style="width:70.0%" alt="The Open a pull request page on GitHub, with main as the base, a title and description, and the button Create pull request."></a></p></li>
+</ol>
+<p>You, or another collaborator on the bypass list, then reviews the pull request: see <a href="#review-pull-request">Approve changes made by others</a>, and merge it into <strong>main</strong>.</p>
+</div>
+</div>
+</div>
+</section>
+<section id="review-pull-request" class="level3 unnumbered">
+<h3 class="unnumbered" data-anchor-id="review-pull-request">Approve changes made by others</h3>
+<p>Now that <strong>main</strong> is protected, collaborators who aren’t on the bypass list can’t change it directly. Instead, they put their changes on a branch of their own, and ask for those changes to be brought into <strong>main</strong>. That request is called a <strong>pull request</strong>: they ask you to “pull” their changes into <strong>main</strong>. (To see what this looks like for them, open the dropdown <em>What does this look like for collaborators who aren’t on the bypass list?</em> above.)</p>
+<p>A pull request shows exactly what they’ve changed, so you can check it before it reaches your landing page. You then approve it and bring the changes into <strong>main</strong>, which is called <strong>merging</strong>, or ask them to change something first. Until a pull request is approved and merged, nothing changes on <strong>main</strong>, and your landing page stays as it is.</p>
+<p>When someone opens a pull request in your repository, GitHub sends you an email, and the <strong>Pull requests</strong> tab in your repository shows a number.</p>
+<p><a href="images/maintenance-13-prnumber.png" class="lightbox" data-gallery="quarto-lightbox-gallery-13"><img src="images/maintenance-13-prnumber.png" class="img-fluid" style="width:50.0%" alt=""></a></p>
+<p>To review a pull request:</p>
+<ol type="1">
+<li><p>In your repository, click <strong>Pull requests</strong>. A list of all open pull requests will open.</p>
+<p><a href="images/maintenance-14-pullrequests.png" class="lightbox" data-gallery="quarto-lightbox-gallery-14"><img src="images/maintenance-14-pullrequests.png" class="img-fluid" style="width:70.0%" alt="The Pull requests tab of a GitHub repository, with one open pull request."></a></p></li>
+<li><p>Open the pull request by clicking its title.</p></li>
+<li><p>Under the ‘Conversation’ tab, read the description.</p></li>
+<li><p>Switch to the <strong>Files changed</strong> tab to see what has changed. Removed lines are red, and added lines are green.</p>
+<p><a href="images/maintenance-15-fileschanged.png" class="lightbox" data-gallery="quarto-lightbox-gallery-15"><img src="images/maintenance-15-fileschanged.png" class="img-fluid" style="width:70.0%" alt="The Files changed tab of a pull request on GitHub, with a removed line in red and an added line in green."></a></p></li>
+<li><p>In the same tab, click <strong>Submit review</strong>, and choose what to do:</p>
+<ul>
+<li><strong>Approve</strong>: the change is fine. Clicking approve will not yet publish the change.</li>
+<li><strong>Request changes</strong>: something needs to change first. Write what, so the collaborator can fix it on the same branch and push it again. The pull request is then updated by itself, and you can review it again.</li>
+</ul>
+<p>Then click <strong>Submit review</strong> at the bottom of the menu.</p>
+<p><a href="images/maintenance-16-approve.png" class="lightbox" data-gallery="quarto-lightbox-gallery-16"><img src="images/maintenance-16-approve.png" class="img-fluid" style="width:50.0%" alt="The Review changes menu of a pull request on GitHub, with Approve selected and the button Submit review."></a></p></li>
+<li><p>If you have approved the changes, and the proposed changes should be published on <strong>main</strong>, go back to the <strong>Conversation</strong> tab and click <strong>Merge pull request</strong>.</p>
+<p><a href="images/maintenance-17-mergepr.png" class="lightbox" data-gallery="quarto-lightbox-gallery-17"><img src="images/maintenance-17-mergepr.png" class="img-fluid" style="width:50.0%" alt=""></a></p>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-3-contents" aria-controls="callout-3" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>A pull request you don’t want to merge?
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-3" class="callout-3-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>If the change shouldn’t go to <strong>main</strong>, for example because it’s meant for a training instance, don’t merge it. At the bottom of the pull request, write a comment saying why, and click <strong>Close pull request</strong>. The changes stay on the collaborator’s branch, so nothing is lost.</p>
+</div>
+</div>
+</div></li>
+<li><p>Click <strong>Confirm merge</strong>. The change is now on <strong>main</strong>, and GitHub updates your landing page.</p>
+<p><a href="images/maintenance-18-confirmmerge.png" class="lightbox" data-gallery="quarto-lightbox-gallery-18"><img src="images/maintenance-18-confirmmerge.png" class="img-fluid" style="width:50.0%" alt=""></a></p></li>
+<li><p>Click <strong>Delete branch</strong>. The branch is no longer needed, because its change is now on <strong>main</strong>.</p>
+<p><a href="images/maintenance-19-deletebranch.png" class="lightbox" data-gallery="quarto-lightbox-gallery-19"><img src="images/maintenance-19-deletebranch.png" class="img-fluid" style="width:70.0%" alt=""></a></p></li>
+</ol>
+</section>
+</section>
+<section id="template-updates" class="level2" data-number="9.2">
+<h2 data-number="9.2" data-anchor-id="template-updates"><span class="header-section-number">9.2</span> How to update to a new version of the template</h2>
+<p>So far, this chapter has been about changes that you and your collaborators make to your training repository - as a copy of the template -, to suit your own training.</p>
+<p>The template itself changes too: it’s improved from time to time, with bug fixes and new features.</p>
+<p>Your repository is an independent copy of the template, so it doesn’t update automatically when the template does. This means that nothing changes without you knowing, and also that you decide yourself whether and when to bring a new version of the template into your repository. To help with this, the template and GitHub can tell you when a new version of the template has come out, and each new version comes with notes on how to update your repository accordingly. This section shows how.</p>
+<section id="how-you-hear-about-a-new-version" class="level3 unnumbered">
+<h3 class="unnumbered" data-anchor-id="how-you-hear-about-a-new-version">How you hear about a new version</h3>
+<p>There are two ways to hear about a new version of the template: an email from GitHub, which you turn on yourself, and a weekly check that is already built into your repository.</p>
+<p><strong>An email from the template repository</strong></p>
+<ol type="1">
+<li><p>Open the <a href="https://github.com/SciLifeLab-Training/scilifelab-training-template">SciLifeLab Training Webpage Template</a> on GitHub.</p></li>
+<li><p>At the top right, click <strong>Watch</strong>, and then <strong>Custom</strong>.</p>
+<p><a href="images/setup-20-watchreleases.png" class="lightbox" data-gallery="quarto-lightbox-gallery-20"><img src="images/setup-20-watchreleases.png" class="img-fluid" style="width:80.0%" alt="The Watch menu of the template repository on GitHub"></a></p></li>
+<li><p>Tick <strong>Releases</strong>, and click <strong>Apply</strong>.</p>
+<p><a href="images/setup-21-watchreleasesettings.png" class="lightbox" data-gallery="quarto-lightbox-gallery-21"><img src="images/setup-21-watchreleasesettings.png" class="img-fluid" style="width:55.0%" alt="The Watch menu of the template repository on GitHub, with Custom selected and Releases ticked."></a></p></li>
+</ol>
+<p>From now on, GitHub sends you an email, to the address linked to your GitHub account, as soon as a new version of the template is released.</p>
+<p><strong>Automated weekly check in your repository</strong></p>
+<p>Your repository checks for new versions of the template by itself, every Monday. When there is a new version, the check opens an issue in your repository, under the <strong>Issues</strong> tab, called <strong>Template update available: version …</strong>.</p>
+<p><a href="images/maintenance-20-issues.png" class="lightbox" data-gallery="quarto-lightbox-gallery-22"><img src="images/maintenance-20-issues.png" class="img-fluid" style="width:65.0%" alt="The issues menu of the training repository on GitHub."></a></p>
+<p>Open the issue and follow the instructions below to update your repository.</p>
+</section>
+<section id="update-your-repository" class="level3 unnumbered">
+<h3 class="unnumbered" data-anchor-id="update-your-repository">Update your repository</h3>
+<p>Once you’ve heard about a new version of the template, updating is optional: your repository, and thus your training website, keeps working without it. If the new template version fixes a problem you have, or adds a feature you’d like to use, it’s a good idea to update.</p>
+<p>What you need to do to incorporate changes to the template to your own repository, depends on what has changed. Each new version of the template comes with <strong>release notes</strong>. These describe the update step by step: which files have changed, where to download them, and anything else you need to do, for example add a new field to a data file. You open the release notes from the email or the issue you received.</p>
+<p>In general, updating your repository works like this:</p>
+<ol type="1">
+<li>Follow the steps in the release notes on <strong>main</strong>, which holds your landing page.</li>
+<li>Follow them on the branch of your current training instance, and of any upcoming instances.</li>
+<li>On each branch, check the <a href="./workflow.html#start-the-preview">preview</a>, then commit and push.</li>
+<li>Close the issue.</li>
+</ol>
+<p>Training instances that have already taken place usually don’t need the update: their websites keep working as they are.</p>
+<div class="callout callout-style-default callout-important callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Important</span>Keep your own training’s files when updating
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>When you update, never copy the template’s <code>data/</code>, <code>content/</code>, <code>instructors/</code> or <code>img/</code> folders over your own. They would replace your training’s information and materials with the template’s examples.</p>
+</div>
+</div>
+<div class="callout callout-style-default callout-important callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Important</span>Keep your changes to the template’s 🔒 files when updating
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>If you changed one of the files marked 🔒 in <a href="./repository-structure.html">Repository structure</a>, for example <code>styles.css</code> to change the colours of your website, copying the new version of that file replaces your changes. Before you copy it, compare the two versions, and add your changes to the new file. Ask for help in the <a href="https://github.com/SciLifeLab-Training/scilifelab-training-template/issues">template repository</a> if you’re unsure.</p>
+</div>
+</div>
+</section>
+<section id="if-you-decide-not-to-update" class="level3 unnumbered">
+<h3 class="unnumbered" data-anchor-id="if-you-decide-not-to-update">If you decide not to update</h3>
+<p>If you don’t want to update, simply close the issue. You won’t be asked about the same version again.</p>
+<p>If you update later, follow the release notes of every version you skipped, starting with the oldest. Each version’s release notes only list the files changed in that version.</p>
+</section>
+</section>
+<section id="weekly-checks" class="level2" data-number="9.3">
+<h2 data-number="9.3" data-anchor-id="weekly-checks"><span class="header-section-number">9.3</span> How the automated link and spelling checks work</h2>
+<p>A training website grows over time, and small problems slip in easily. A typo in a new page goes unnoticed, or a link that worked when you added it stops working because the other website moved or removed the page. These are some of the most common problems on training websites, and they’re hard to spot yourself, especially on a website with many pages and training instances.</p>
+<p>That’s why your repository automatically checks your training website for you, every Monday morning. It looks for broken links on your published website, and for possible typos in the files you write yourself. You don’t have to do anything for this: the checks run by themselves, from the <strong>main</strong> branch, and only ask for your attention when they find something.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 75%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Check</th>
+<th>What it looks at</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Links</strong></td>
+<td>Every link on your published website, on the landing page and in all training instances, including links to other websites</td>
+</tr>
+<tr class="even">
+<td><strong>Spelling</strong></td>
+<td>The files you write yourself, on <strong>main</strong> and on every training instance branch: the data files, the pages, your materials and the instructor notes</td>
+</tr>
+</tbody>
+</table>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Note
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>The checks never stop your website from being built or published, even when they find something: they only report it.</p>
+</div>
+</div>
+<section id="how-do-i-know-the-check-found-something" class="level3 unnumbered">
+<h3 class="unnumbered" data-anchor-id="how-do-i-know-the-check-found-something">How do I know the check found something?</h3>
+<p>When a check finds something, it opens an <strong>issue</strong> in your repository, and GitHub usually sends you an email about it. In your repository on GitHub, a number then appears next to <strong>Issues</strong> at the top.</p>
+<p><a href="images/maintenance-21-issuefound.png" class="lightbox" data-gallery="quarto-lightbox-gallery-23"><img src="images/maintenance-21-issuefound.png" class="img-fluid" style="width:65.0%" alt="The tabs at the top of a GitHub repository, with the number 1 next to Issues."></a></p>
+<p>To see what the check found, click <strong>Issues</strong>. A list of open issues appears. The link and spelling check’s issue is called <strong>Weekly check: broken links and possible typos</strong>.</p>
+<p><a href="images/maintenance-22-issuesmenu.png" class="lightbox" data-gallery="quarto-lightbox-gallery-24"><img src="images/maintenance-22-issuesmenu.png" class="img-fluid" style="width:75.0%" alt="The list of open issues in a GitHub repository, with the issue Weekly check: broken links and possible typos."></a></p>
+<p>Click the issue to open it. It lists what the check found, in two parts: <strong>Broken links</strong> and <strong>Possible typos</strong>.</p>
+<p><a href="images/maintenance-23-weeklycheckoutput.png" class="lightbox" data-gallery="quarto-lightbox-gallery-25"><img src="images/maintenance-23-weeklycheckoutput.png" class="img-fluid" style="width:70.0%" alt="An issue called Weekly check: broken links and possible typos. Under Broken links, a link on the page 0000/content/index.html that gives 404 Not Found. Under Possible typos, three lines, each with the branch, the file and line number, the misspelled word and a suggestion."></a></p>
+<p><strong>Broken links</strong> are listed per page of your published website. In this example, the page is <code>0000/content/index.html</code>:</p>
+<ul>
+<li><code>0000</code> is the training instance, so the branch <strong>release-0000</strong>.</li>
+<li><code>content/index.html</code> is the page, which comes from the file <code>content/index.qmd</code> on that branch.</li>
+</ul>
+<p>The broken link itself is <code>https://github.com/SciLifeLab-Training/markdown-exercises-does-not-exist</code>, and <strong>404 Not Found</strong> means that the page it points to doesn’t exist. (Links on the landing page are listed under pages without a number in front, such as <code>index.html</code>, and come from <strong>main</strong>.)</p>
+<p><strong>Possible typos</strong> are listed one per line: the branch, the file and line number, the word, and a suggestion. In this example, there are three:</p>
+<ul>
+<li>On <strong>release-0000</strong>, in <code>content/index.qmd</code>, line 7: “seperate” should be “separate”.</li>
+<li>On <strong>release-0000</strong>, in <code>data/course.yml</code>, line 81: “langauge” should be “language”.</li>
+<li>On <strong>release-0000</strong>, in <code>data/course.yml</code>, line 85: “excercises” should be “exercises”.</li>
+</ul>
+</section>
+<section id="broken-links-and-typos" class="level3 unnumbered">
+<h3 class="unnumbered" data-anchor-id="broken-links-and-typos">Fixing broken links and typos</h3>
+<p>Fixing broken links and typos is optional, and you don’t have to fix everything at once. Each week, the check updates the same issue with what’s left, and closes it automatically once everything is fixed.</p>
+<p>To fix what the check found:</p>
+<ol type="1">
+<li><p><a href="./training-instances.html#switch-branch">Switch</a> to the branch named in the issue.</p></li>
+<li><p>Fix each broken link or typo in the file where it appears:</p>
+<ul>
+<li><p><strong>Broken link:</strong> search the file for the link’s address, then correct or remove it.</p>
+<p><a href="images/maintenance-24-fixbrokenlink.png" class="lightbox" data-gallery="quarto-lightbox-gallery-26"><img src="images/maintenance-24-fixbrokenlink.png" class="img-fluid" style="width:70.0%" alt="Searching a file for a broken link's address in the editor."></a></p></li>
+<li><p><strong>Typo:</strong> go to the line number given in the issue, and correct the word.</p>
+<p><a href="images/maintenance-25-typecontent.png" class="lightbox" data-gallery="quarto-lightbox-gallery-27"><img src="images/maintenance-25-typecontent.png" class="img-fluid" style="width:70.0%" alt="The issue listing a typo with its file and line number."></a></p>
+<p><a href="images/maintenance-26-typodata.png" class="lightbox" data-gallery="quarto-lightbox-gallery-28"><img src="images/maintenance-26-typodata.png" class="img-fluid" style="width:70.0%" alt="Correcting the misspelled word at that line in the file."></a></p></li>
+</ul></li>
+<li><p><a href="./workflow.html#commit-and-push-your-changes">Commit and push</a> your changes.</p>
+<p><a href="images/maintenance-27-pushcommit.png" class="lightbox" data-gallery="quarto-lightbox-gallery-29"><img src="images/maintenance-27-pushcommit.png" class="img-fluid" style="width:30.0%" alt="The Source Control panel in VS Code, with a commit message typed in and the Commit button."></a></p></li>
+</ol>
+<p>The next check, on Monday, updates the issue. If everything is fixed, it closes the issue by itself. The issues tab will then show no open issues.</p>
+<p><a href="images/maintenance-28-issueclosed.png" class="lightbox" data-gallery="quarto-lightbox-gallery-30"><img src="images/maintenance-28-issueclosed.png" class="img-fluid" style="width:75.0%" alt="A closed issue on GitHub, with the comment: Everything is fixed: this week's check found no broken links or typos."></a></p>
+<p>If the check finds new broken links or possible typos (or the old ones are not fixed), it updates the open issue, or opens a new one if the last one was already closed.</p>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-7-contents" aria-controls="callout-7" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>A link works, or a word is spelled correctly, but it’s still reported?
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-7" class="callout-7-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<ul>
+<li><p><strong>A link that works,</strong> but can’t be checked automatically, for example a page that needs a login: add its address to the file <code>.lycheeignore</code> on <strong>main</strong>, on a line of its own, for example <code>https://canvas.su.se/courses/12345</code>. The link check then skips it, and every longer address that starts with it.</p>
+<p><a href="images/maintenance-29-lycheeignore.png" class="lightbox" data-gallery="quarto-lightbox-gallery-31"><img src="images/maintenance-29-lycheeignore.png" class="img-fluid" style="width:70.0%" alt=""></a></p></li>
+<li><p><strong>A word that is spelled correctly,</strong> for example a name or a word in another language, such as the Swedish “som”: add it to the file <code>.codespell-ignore</code> on <strong>main</strong>, in lower case, on a line of its own. The spelling check then accepts it.</p>
+<p><a href="images/maintenance-30-codespellignore.png" class="lightbox" data-gallery="quarto-lightbox-gallery-32"><img src="images/maintenance-30-codespellignore.png" class="img-fluid" style="width:70.0%" alt=""></a></p></li>
+</ul>
+<p>Links to other websites can also be reported now and then because that website was briefly down. If the link works when you try it, wait for the next week’s check: it’s usually gone.</p>
+</div>
+</div>
+</div>
+
+
+</section>
+</section>
+
+</main> <!-- /main -->
+<script>
+// Show the page footer (set in _quarto.yml) as a card in the content
+// column, directly below the links to the previous and next chapter.
+document.addEventListener("DOMContentLoaded", function () {
+  var text = document.querySelector(".nav-footer .nav-footer-center");
+  var navigation = document.querySelector("nav.page-navigation");
+
+  if (!text || !navigation) {
+    return;
+  }
+
+  var card = document.createElement("div");
+  card.className = "guide-page-footer";
+  card.innerHTML = text.innerHTML;
+  navigation.insertAdjacentElement("afterend", card);
+
+  document.body.classList.add("has-guide-page-footer");
+});
+</script>
+
+
+<script>
+// Clearer browser tab titles: "User Guide: <chapter>" on the chapter
+// pages, and the full name of the guide on the start page.
+document.addEventListener("DOMContentLoaded", function () {
+  var chapter = document.querySelector("h1.title .chapter-title");
+  var isStartPage = document.body.classList.contains("intro-page");
+
+  if (chapter && !isStartPage) {
+    document.title = "User Guide: " + chapter.textContent.trim();
+  } else {
+    document.title = "Training Webpage Template – User Guide";
+  }
+});
+</script>
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+<nav class="page-navigation" aria-label="Page">
+  <div class="nav-page nav-page-previous">
+      <a href="./instance-pages-content.html" class="pagination-link" aria-label="Instance pages - Content">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Instance pages - Content</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./fairification.html" class="pagination-link" aria-label="FAIRification">
+        <span class="nav-page-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">FAIRification</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+      &nbsp;
+    </div>   
+    <div class="nav-footer-center">
+<p>This User Guide is maintained by the SciLifeLab Training Hub.<br> Questions, problems or ideas for improving the guide? <a href="https://github.com/SciLifeLab-Training/scilifelab-training-template-user-guide/issues">Open an issue for the guide</a>. Questions, problems or ideas for improving the template? <a href="https://github.com/SciLifeLab-Training/scilifelab-training-template/issues">Open an issue for the template</a>. Or email us at <a href="mailto:training@scilifelab.se">training@scilifelab.se</a>.</p>
+</div>
+    <div class="nav-footer-right">
+      &nbsp;
+    </div>
+  </div>
+</footer>
+<script>var lightboxQuarto = GLightbox({"closeEffect":"zoom","descPosition":"bottom","loop":false,"openEffect":"zoom","selector":".lightbox"});
+(function() {
+  let previousOnload = window.onload;
+  window.onload = () => {
+    if (previousOnload) {
+      previousOnload();
+    }
+    lightboxQuarto.on('slide_before_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      const href = trigger.getAttribute('href');
+      if (href !== null) {
+        const imgEl = window.document.querySelector(`a[href="${href}"] img`);
+        if (imgEl !== null) {
+          const srcAttr = imgEl.getAttribute("src");
+          if (srcAttr && srcAttr.startsWith("data:")) {
+            slideConfig.href = srcAttr;
+          }
+        }
+      } 
+    });
+  
+    lightboxQuarto.on('slide_after_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(slideNode);
+      }
+    });
+  
+  };
+  
+})();
+          </script>
+
+
+
+
+</body></html>

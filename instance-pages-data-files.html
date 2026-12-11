@@ -172,8 +172,14 @@ ul.task-list li input[type="checkbox"] {
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
+  <a href="./maintenance.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Maintain your training</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
   <a href="./fairification.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">FAIRification</span></span></a>
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">FAIRification</span></span></a>
   </div>
 </li>
     </ul>
@@ -491,7 +497,7 @@ Many of the changes work the same as on the landing page, so visit <a href="./la
 <p><a href="images/ipdatafiles-10-courseymloverview.png" class="lightbox" data-gallery="quarto-lightbox-gallery-10"><img src="images/ipdatafiles-10-courseymloverview.png" class="img-fluid" style="width:80.0%" alt="Screenshot: all values filled in for the mock course introduction to r in course.yml."></a></p>
 <p>and on the syllabus page:</p>
 <p><a href="images/ipdatafiles-11-courseymlsyllabus.png" class="lightbox" data-gallery="quarto-lightbox-gallery-11"><img src="images/ipdatafiles-11-courseymlsyllabus.png" class="img-fluid" style="width:80.0%" alt="Screenshot: all values filled in for the mock course introduction to r in course.yml."></a></p>
-<p>The other fields under <code>reuse</code> can stay as they are for now. The box below explains what they are for.</p>
+<p>Like for the landing page, the other fields under <code>reuse</code> can stay as they are for now. The box below explains what they are for.</p>
 <div class="callout callout-style-default callout-note callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-6-contents" aria-controls="callout-6" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
@@ -505,7 +511,8 @@ Many of the changes work the same as on the landing page, so visit <a href="./la
 <div id="callout-6" class="callout-6-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <ul>
-<li><code>doi</code>, <code>version_doi</code>, <code>release_date</code> and <code>zenodo_communities</code> belong to publishing your training on Zenodo, and are explained in <a href="./fairification.html#fairification-your-part">FAIRification: your part</a>.</li>
+<li><code>subjects</code>: add training subject terms from EDAM or another shared vocabulary, read by training registries such as ELIXIR TeSS. How to add them is explained in <a href="./fairification.html#fill-in-the-data-files">FAIRification - Fill in the data files carefully</a>.</li>
+<li><code>doi</code>, <code>version_doi</code>, <code>release_date</code> and <code>zenodo_communities</code>: belong to publishing your training on Zenodo, and are explained in <a href="./fairification.html#publish-on-zenodo">FAIRification - Publish on Zenodo</a>.</li>
 <li><code>licence_id</code>, <code>version</code>, <code>website_url</code> and <code>preferred_citation</code> can stay empty for most trainings. The template works out the version and the address of your website from the branch name, and creates the citation from your team, title and DOI.</li>
 </ul>
 </div>

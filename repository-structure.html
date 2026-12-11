@@ -207,8 +207,14 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
+  <a href="./maintenance.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Maintain your training</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
   <a href="./fairification.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">FAIRification</span></span></a>
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">FAIRification</span></span></a>
   </div>
 </li>
     </ul>
@@ -447,73 +453,58 @@ Tip
 <td style="text-align: center;">✏️ 🔄</td>
 </tr>
 <tr class="even">
+<td><code>.lycheeignore</code>, <code>.codespell-ignore</code></td>
+<td>The links the weekly link check skips, and the words the spelling check accepts. Add your own when something is reported that isn’t a problem</td>
+<td style="text-align: center;">✏️</td>
+</tr>
+<tr class="odd">
 <td><code>_generated/</code></td>
 <td>The sections of the landing page, built from your data files</td>
 <td style="text-align: center;">🔄</td>
 </tr>
-<tr class="odd">
-<td><code>CITATION.cff</code></td>
-<td>How to cite your training, built from your data files</td>
-<td style="text-align: center;">🔄</td>
-</tr>
 <tr class="even">
-<td><code>.zenodo.json</code></td>
-<td>The information Zenodo uses when you publish your training, built from your data files</td>
+<td><code>CITATION.cff</code>, <code>.zenodo.json</code></td>
+<td>How to cite your training, and the information Zenodo uses when you publish it, both built from your data files</td>
 <td style="text-align: center;">🔄</td>
 </tr>
 <tr class="odd">
-<td><code>LICENSE.md</code></td>
-<td>The full text of the licence of your training: CC BY 4.0, unless you choose another licence in <code>data/course.yml</code>. Only replace it if you do</td>
+<td><code>LICENSE.md</code>, <code>CONTRIBUTING.md</code></td>
+<td>The full text of your training’s licence (CC BY 4.0, unless you choose another in <code>data/course.yml</code>; only replace it if you do), and how others can report problems and suggest improvements (ready to use, but you can adapt it)</td>
 <td style="text-align: center;">✏️ 🔒</td>
 </tr>
 <tr class="even">
-<td><code>CONTRIBUTING.md</code></td>
-<td>How others can report problems and suggest improvements to your training. Ready to use, but you can adapt it if you like</td>
-<td style="text-align: center;">✏️ 🔒</td>
-</tr>
-<tr class="odd">
 <td><code>index.qmd</code>, <code>_sections/</code></td>
 <td>The building blocks that put the landing page together</td>
 <td style="text-align: center;">🔒</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><code>styles.css</code></td>
 <td>The look of the website: colours, fonts and layout</td>
 <td style="text-align: center;">🔒</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><code>_template/</code></td>
 <td>Information about the template itself, used only while template mode is on. You can delete it once you’ve switched template mode off</td>
 <td style="text-align: center;">🔒</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><code>scripts/</code>, <code>tests/</code></td>
 <td>The scripts that build the website, and the tests that check them</td>
 <td style="text-align: center;">🔒</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><code>.github/</code></td>
-<td>The automatic processes that publish your website on GitHub, and that check once a week whether there is a new version of the template</td>
+<td>The automatic processes that publish your website, and the weekly checks for broken links, typos and new versions of the template</td>
 <td style="text-align: center;">🔒</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><code>.template-version</code></td>
-<td>The version of the template your training is based on. If a newer version comes out, an issue appears in your repository to tell you, with a link to what has changed and how to update your repository.</td>
-<td style="text-align: center;">🔒</td>
-</tr>
-<tr class="odd">
-<td><code>.vscode/</code></td>
-<td>Settings for VS Code, such as the extensions it recommends when you open the repository</td>
+<td>The version of the template your training is based on, which the weekly check compares with the latest version</td>
 <td style="text-align: center;">🔒</td>
 </tr>
 <tr class="even">
-<td><code>.gitignore</code></td>
-<td>The list of files that stay on your computer and are never uploaded to GitHub, such as your preview and environment</td>
-<td style="text-align: center;">🔒</td>
-</tr>
-<tr class="odd">
-<td><code>_quarto.yml</code>, <code>requirements.txt</code>, <code>requirements-dev.txt</code></td>
-<td>Settings for Quarto, and the Python packages the scripts need</td>
+<td><code>_quarto.yml</code>, <code>requirements.txt</code>, <code>requirements-dev.txt</code>, <code>.vscode/</code>, <code>.gitignore</code></td>
+<td>Settings: for Quarto, the Python packages the scripts need, the extensions VS Code recommends, and the files that are never uploaded to GitHub, such as your preview and environment</td>
 <td style="text-align: center;">🔒</td>
 </tr>
 </tbody>
@@ -664,27 +655,49 @@ Note
 </section>
 <section id="three-kinds-of-values" class="level3 unnumbered">
 <h3 class="unnumbered" data-anchor-id="three-kinds-of-values">Three kinds of values</h3>
-<p><strong>Values</strong> in data forms come in three forms:</p>
+<p><strong>Values</strong> in data files come in three forms:</p>
 <ul>
-<li><strong>A single line of text</strong>, between quotation marks:</li>
-</ul>
+<li><p><strong>A single line of text</strong>, between quotation marks:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3"><pre class="sourceCode yaml code-with-copy"><code class="sourceCode yaml"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="fu">title</span><span class="kw">:</span><span class="at"> </span><span class="st">"Introduction to R"</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<ul>
-<li><strong>Several paragraphs</strong>, after <code>|</code>. Start each line with the same number of spaces, and separate paragraphs with an empty line:</li>
-</ul>
+<p>An empty text value is written as <code>""</code>, for example <code>doi: ""</code>. To add the value, type your text between the quotation marks: <code>doi: "10.5281/zenodo.1234567"</code>.</p></li>
+<li><p><strong>Several paragraphs</strong>, after <code>|</code>. Start each line with the same number of spaces, and separate paragraphs with an empty line:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb4"><pre class="sourceCode yaml code-with-copy"><code class="sourceCode yaml"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="fu">description</span><span class="kw">: </span><span class="ch">|</span></span>
 <span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a>  This training introduces R, a free and widely used programming</span>
 <span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a>  language for data analysis.</span>
 <span id="cb4-4"><a href="#cb4-4" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb4-5"><a href="#cb4-5" aria-hidden="true" tabindex="-1"></a>  Through short demonstrations and hands-on exercises, you learn how to</span>
-<span id="cb4-6"><a href="#cb4-6" aria-hidden="true" tabindex="-1"></a>  read, clean, summarise and plot your data.</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<ul>
-<li><strong>A list</strong>: each line starting with <code>-</code> is one item. To add an item, copy a whole line, paste it below, and change the text. To remove an item, delete its whole line:</li>
-</ul>
+<span id="cb4-5"><a href="#cb4-5" aria-hidden="true" tabindex="-1"></a>  Through short demonstrations and hands-on exercises, you learn</span>
+<span id="cb4-6"><a href="#cb4-6" aria-hidden="true" tabindex="-1"></a>  how to read, clean, summarise and plot your data.</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div></li>
+<li><p><strong>A list</strong>: each line starting with <code>-</code> is one item. To add an item, copy a whole line, paste it below, and change the text. To remove an item, delete its whole line:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb5"><pre class="sourceCode yaml code-with-copy"><code class="sourceCode yaml"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="fu">keywords</span><span class="kw">:</span></span>
 <span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="kw">-</span><span class="at"> </span><span class="st">"R"</span></span>
 <span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="kw">-</span><span class="at"> </span><span class="st">"Data analysis"</span></span>
 <span id="cb5-4"><a href="#cb5-4" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="kw">-</span><span class="at"> </span><span class="st">"Data visualisation"</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>An empty list value is written as <code>[]</code>, for example <code>funding: []</code>. To add the value, replace <code>[]</code> with the list items, each on its own line, starting with <code>-</code> and indented under the field name.</p>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-5-contents" aria-controls="callout-5" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>A list where each item has several fields
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-5" class="callout-5-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>In some lists, each item has more than one field, for example <code>funding</code>, where each funder has a name, a grant number and a grant title. Then only the first field of each item starts with <code>-</code>, and the other fields of the same item line up under it:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb6"><pre class="sourceCode yaml code-with-copy"><code class="sourceCode yaml"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="fu">funding</span><span class="kw">:</span></span>
+<span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="kw">-</span><span class="at"> </span><span class="fu">funder</span><span class="kw">:</span><span class="at"> </span><span class="st">"European Commission"</span></span>
+<span id="cb6-3"><a href="#cb6-3" aria-hidden="true" tabindex="-1"></a><span class="at">    </span><span class="fu">grant_number</span><span class="kw">:</span><span class="at"> </span><span class="st">"101057388"</span></span>
+<span id="cb6-4"><a href="#cb6-4" aria-hidden="true" tabindex="-1"></a><span class="at">    </span><span class="fu">grant_title</span><span class="kw">:</span><span class="at"> </span><span class="st">"Name of the project"</span></span>
+<span id="cb6-5"><a href="#cb6-5" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="kw">-</span><span class="at"> </span><span class="fu">funder</span><span class="kw">:</span><span class="at"> </span><span class="st">"Swedish Research Council"</span></span>
+<span id="cb6-6"><a href="#cb6-6" aria-hidden="true" tabindex="-1"></a><span class="at">    </span><span class="fu">grant_number</span><span class="kw">:</span><span class="at"> </span><span class="st">"2023-01234"</span></span>
+<span id="cb6-7"><a href="#cb6-7" aria-hidden="true" tabindex="-1"></a><span class="at">    </span><span class="fu">grant_title</span><span class="kw">:</span><span class="at"> </span><span class="st">"Name of the other project"</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>To add an item, copy all its lines, from the <code>-</code> to the last field, and paste them below.</p>
+</div>
+</div>
+</div></li>
+</ul>
 </section>
 <section id="keep-the-layout-as-it-is" class="level3 unnumbered">
 <h3 class="unnumbered" data-anchor-id="keep-the-layout-as-it-is">Keep the layout as it is</h3>
