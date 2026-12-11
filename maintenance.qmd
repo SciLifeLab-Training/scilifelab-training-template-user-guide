@@ -9,12 +9,15 @@ other websites may stop working over time, and new, updated versions of the
 template may be released. This chapter shows how to keep your repository
 collaborative, up to date and free of errors.
 
-You will learn:
+You will learn how to:
 
-- [How to work with collaborators](#how-to-work-with-collaborators): give others access, protect the landing page, and handle pull requests. 
-- [How to update to a new version of the template](#template-updates): be notified when a new version of the template is released, and update your repository accordingly. 
-- [How the automated link and spelling checks work](#weekly-checks): and what to do when they
-  find something.
+- [Work with collaborators](#how-to-work-with-collaborators): give
+  others access to your repository, protect the landing page, and
+  review changes that others propose.
+- [Update to a new version of the template](#template-updates): hear
+  when a new version comes out, and update your repository.
+- [Use the automated link and spelling checks](#weekly-checks): see
+  what they found, and fix it.
 
 <br>
 
