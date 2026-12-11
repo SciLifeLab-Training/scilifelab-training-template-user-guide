@@ -434,21 +434,22 @@ the open issue, or opens a new one if the last one was already closed.
 ::: {.callout-note collapse="true" title="A link works, or a word is spelled correctly, but it's still reported?"}
 - **A link that works,** but can't be checked automatically, for
   example a page that needs a login: add its address to the file
-  `.lycheeignore` on **main**, on a line of its own. The link check
-  then skips it.
-- **A word that is spelled correctly,** for example a name: add it to
-  the file `.codespell-ignore` on **main**, in lower case, on a line of
-  its own. The spelling check then accepts it.
+  `.lycheeignore` on **main**, on a line of its own, for example
+  `https://canvas.su.se/courses/12345`. The link check then skips it,
+  and every longer address that starts with it.
+
+   ![](images/maintenance-29-lycheeignore.png){width=70% fig-alt=""}
+
+
+- **A word that is spelled correctly,** for example a name or a word in
+  another language, such as the Swedish "som": add it to the file
+  `.codespell-ignore` on **main**, in lower case, on a line of its own.
+  The spelling check then accepts it.
+
+   ![](images/maintenance-30-codespellignore.png){width=70% fig-alt=""}
+
 
 Links to other websites can also be reported now and then because that
 website was briefly down. If the link works when you try it, wait for
 the next week's check: it's usually gone.
-:::
-
-::: {.callout-tip collapse="true" title="Don't want to wait until Monday?"}
-You can run the check yourself. First wait until your website has been
-rebuilt: under **Actions**, the run for your push should have a green
-tick. Then click **Check links and spelling** in the list on the left,
-click **Run workflow**, leave the branch on **main**, and click the
-green **Run workflow** button.
 :::
